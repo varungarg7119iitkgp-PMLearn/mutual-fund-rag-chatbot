@@ -15,17 +15,17 @@
     ]
   },
   "nav": {
-    "value": 41.78,
-    "date": "01-Dec-2026",
+    "value": 41.44,
+    "date": "02-Dec-2026",
     "high_52w": null,
     "high_52w_date": null,
     "low_52w": null,
     "low_52w_date": null
   },
   "returns": {
-    "one_year": 11.32,
-    "three_year": 18.27,
-    "five_year": 24.7,
+    "one_year": 10.27,
+    "three_year": 17.24,
+    "five_year": 23.77,
     "since_inception": 16.04,
     "benchmark_one_year": null,
     "benchmark_three_year": null,
@@ -36,10 +36,10 @@
   },
   "risk": {
     "riskometer": "Very High",
-    "standard_deviation": 22.86,
+    "standard_deviation": 22.8,
     "sharpe_ratio": 0.61,
     "beta": 0.95,
-    "alpha": 0.08
+    "alpha": 0.09
   },
   "portfolio": {
     "top_holdings": [
@@ -116,7 +116,7 @@
     "turnover_ratio": 11
   },
   "operations": {
-    "expense_ratio": 0.74,
+    "expense_ratio": 0.73,
     "exit_load": "Exit load of 1% if redeemed within 30 days.",
     "min_investment": {
       "sip": 100,
@@ -150,5 +150,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/aditya-birla-sun-life-psu-equity-fund-direct-growth"
   ],
-  "last_scraped_at": "2026-12-01T17:46:48.747241Z"
+  "last_scraped_at": "2026-12-02T23:01:45.363821Z"
 }
