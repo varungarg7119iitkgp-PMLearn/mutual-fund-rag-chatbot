@@ -14,17 +14,17 @@
     ]
   },
   "nav": {
-    "value": 28.3713,
-    "date": "02-Dec-2026",
+    "value": 28.3824,
+    "date": "03-Dec-2026",
     "high_52w": null,
     "high_52w_date": null,
     "low_52w": null,
     "low_52w_date": null
   },
   "returns": {
-    "one_year": 10.91,
+    "one_year": 10.89,
     "three_year": 12.9,
-    "five_year": 10.81,
+    "five_year": 10.82,
     "since_inception": 8.39,
     "benchmark_one_year": null,
     "benchmark_three_year": null,
@@ -162,5 +162,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/birla-sun-life-corporate-bond-fund-direct-growth"
   ],
-  "last_scraped_at": "2026-12-02T23:01:12.845820Z"
+  "last_scraped_at": "2026-12-04T02:18:01.695720Z"
 }

@@ -1,30 +1,30 @@
 [
   {
-    "chunk_id": "1f5566f5-2f83-4a0d-9a81-ba50b42cdd70",
-    "text": "Aditya Birla Sun Life Credit Risk Fund Direct Growth is a Debt mutual fund scheme from Aditya Birla Sun Life Mutual Fund with a risk level rated as High. Latest NAV as of 2026-12-02 is ₹28.37.",
+    "chunk_id": "4362e33d-0e15-486b-8239-28327f0b0f2c",
+    "text": "Aditya Birla Sun Life Credit Risk Fund Direct Growth is a Debt mutual fund scheme from Aditya Birla Sun Life Mutual Fund with a risk level rated as High. Latest NAV as of 2026-12-03 is ₹28.38.",
     "metadata": {
       "fund_id": "INF209KA1K88",
       "amc_name": "Aditya Birla Sun Life Mutual Fund",
       "benchmark_name": "CRISIL Credit Risk Debt B-II Index",
       "riskometer": "High",
       "nav": {
-        "value": 28.3713,
-        "date": "2026-12-02"
+        "value": 28.3824,
+        "date": "2026-12-03"
       },
-      "last_scraped_at": "2026-12-02T23:01:12.845820Z",
+      "last_scraped_at": "2026-12-04T02:18:01.695720Z",
       "source_urls": [
         "https://groww.in/mutual-funds/birla-sun-life-corporate-bond-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "414e7fc3-42eb-4cb6-b2d3-9071461e4d6b",
-    "text": "1Y returns: 10.91%. 3Y annualised returns: 12.90%. 5Y annualised returns: 10.81%. Since inception returns: 8.39%. Compared with category 1Y average 10.26%. category 3Y average 8.66%. category 5Y average 9.04%.",
+    "chunk_id": "cc3ed77d-1c6c-43c5-afb1-9dc15c06efec",
+    "text": "1Y returns: 10.89%. 3Y annualised returns: 12.90%. 5Y annualised returns: 10.82%. Since inception returns: 8.39%. Compared with category 1Y average 10.26%. category 3Y average 8.66%. category 5Y average 9.04%.",
     "metadata": {
       "returns": {
-        "one_year": 10.91,
+        "one_year": 10.89,
         "three_year": 12.9,
-        "five_year": 10.81,
+        "five_year": 10.82,
         "since_inception": 8.39,
         "benchmark_one_year": null,
         "benchmark_three_year": null,
@@ -33,14 +33,14 @@
         "category_avg_three_year": 8.660538129768607,
         "category_avg_five_year": 9.041288232241179
       },
-      "last_scraped_at": "2026-12-02T23:01:12.845820Z",
+      "last_scraped_at": "2026-12-04T02:18:01.695720Z",
       "source_urls": [
         "https://groww.in/mutual-funds/birla-sun-life-corporate-bond-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "bbea0ea8-0d3b-4176-b4b3-26cc22af889c",
+    "chunk_id": "8de753d5-bb72-4a88-a32c-f7eaf28f2b12",
     "text": "Risk level: High. Standard deviation: 3.05. Sharpe ratio: 2.21.",
     "metadata": {
       "risk": {
@@ -50,14 +50,14 @@
         "beta": null,
         "alpha": null
       },
-      "last_scraped_at": "2026-12-02T23:01:12.845820Z",
+      "last_scraped_at": "2026-12-04T02:18:01.695720Z",
       "source_urls": [
         "https://groww.in/mutual-funds/birla-sun-life-corporate-bond-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "78be17aa-8dda-4661-83e8-02fdad1e395d",
+    "chunk_id": "445fd65a-bd2d-4b9b-8b13-af443e216df5",
     "text": "Expense ratio is 0.81%. Exit load policy: Exit load of 1%, if redeemed within 1 Year. Minimum SIP investment is ₹100. Minimum lump-sum investment is ₹100. Taxation: Returns are taxed as per your Income Tax slab.",
     "metadata": {
       "operations": {
@@ -71,14 +71,14 @@
         "launch_date": null,
         "taxation": "Returns are taxed as per your Income Tax slab."
       },
-      "last_scraped_at": "2026-12-02T23:01:12.845820Z",
+      "last_scraped_at": "2026-12-04T02:18:01.695720Z",
       "source_urls": [
         "https://groww.in/mutual-funds/birla-sun-life-corporate-bond-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "672d8069-0c30-45a9-9346-d9a7834facbe",
+    "chunk_id": "5d38ced0-90d2-4f65-87f7-8de23af4b819",
     "text": "Top holdings include: Repo (13.50%), GOVERNMENT OF INDIA 37426 GOI 11MY36 6.94 FV RS 100 (9.00%), SK FINANCE LIMITED 9.1 NCD 10AG29 FVRS1LAC (5.32%), ERIS LIFESCIENCES LIMITED STRPP II 8.73 NCD 07JU27 FVRS1LAC (4.57%), JUBILANT BEVCO LIMITED NCD 31MY28 FVRS1LAC (4.25%), JTPM METAL TRADERS LIMITED NCD 30AP30 FVRS1LAC (3.68%), ADANI AIRPORT HOLDINGS LIMITED 8.45 NCD 12FB29 FVRS1LAC (3.44%), GMR AIRPORTS LIMITED 5 BD 13FB27 FVRS1LAC (3.21%), SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR I 6.66 BD 25OT28 FVRS1LAC (2.82%), Net Receivables (2.66%).",
     "metadata": {
       "top_holdings": [
@@ -144,14 +144,14 @@
         }
       ],
       "turnover_ratio": 59,
-      "last_scraped_at": "2026-12-02T23:01:12.845820Z",
+      "last_scraped_at": "2026-12-04T02:18:01.695720Z",
       "source_urls": [
         "https://groww.in/mutual-funds/birla-sun-life-corporate-bond-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "8686da19-70f3-471e-a85a-edd79c77ce5b",
+    "chunk_id": "d97aa8a7-63a5-4a14-b94d-9ccb75720253",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -159,38 +159,38 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:01:12.845820Z",
+      "last_scraped_at": "2026-12-04T02:18:01.695720Z",
       "source_urls": [
         "https://groww.in/mutual-funds/birla-sun-life-corporate-bond-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "249078f2-3862-462b-adb6-dd9f7c4d6ab8",
-    "text": "Aditya Birla Sun Life Medium Term Fund Direct Growth is a Debt mutual fund scheme from Aditya Birla Sun Life Mutual Fund with a risk level rated as High. Latest NAV as of 2026-12-02 is ₹48.29.",
+    "chunk_id": "4d9096bc-69b2-4830-819f-9a9739dbf4fa",
+    "text": "Aditya Birla Sun Life Medium Term Fund Direct Growth is a Debt mutual fund scheme from Aditya Birla Sun Life Mutual Fund with a risk level rated as High. Latest NAV as of 2026-12-03 is ₹48.32.",
     "metadata": {
       "fund_id": "INF209K01XA9",
       "amc_name": "Aditya Birla Sun Life Mutual Fund",
       "benchmark_name": "CRISIL Medium Duration Debt A-III Index",
       "riskometer": "High",
       "nav": {
-        "value": 48.2928,
-        "date": "2026-12-02"
+        "value": 48.3249,
+        "date": "2026-12-03"
       },
-      "last_scraped_at": "2026-12-02T23:01:18.938635Z",
+      "last_scraped_at": "2026-12-04T02:18:08.283806Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-medium-term-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "4ccf6a2c-f5d1-4c98-83ce-94adb1bee971",
-    "text": "1Y returns: 7.50%. 3Y annualised returns: 10.40%. 5Y annualised returns: 12.57%. Since inception returns: 4.91%. Compared with category 1Y average 7.95%. category 3Y average 7.55%. category 5Y average 6.56%.",
+    "chunk_id": "5dbe49b0-8fa0-4fc1-a9c4-d6c757e4f37b",
+    "text": "1Y returns: 7.54%. 3Y annualised returns: 10.41%. 5Y annualised returns: 12.58%. Since inception returns: 4.91%. Compared with category 1Y average 7.95%. category 3Y average 7.55%. category 5Y average 6.56%.",
     "metadata": {
       "returns": {
-        "one_year": 7.5,
-        "three_year": 10.4,
-        "five_year": 12.57,
+        "one_year": 7.54,
+        "three_year": 10.41,
+        "five_year": 12.58,
         "since_inception": 4.91,
         "benchmark_one_year": null,
         "benchmark_three_year": null,
@@ -199,14 +199,14 @@
         "category_avg_three_year": 7.553749933495577,
         "category_avg_five_year": 6.562503821380625
       },
-      "last_scraped_at": "2026-12-02T23:01:18.938635Z",
+      "last_scraped_at": "2026-12-04T02:18:08.283806Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-medium-term-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "721218ab-ecce-41c1-abe7-329478284ad9",
+    "chunk_id": "715499cf-729a-45ca-9974-4373ecf97885",
     "text": "Risk level: High. Standard deviation: 2.16. Sharpe ratio: 2.06.",
     "metadata": {
       "risk": {
@@ -216,14 +216,14 @@
         "beta": null,
         "alpha": null
       },
-      "last_scraped_at": "2026-12-02T23:01:18.938635Z",
+      "last_scraped_at": "2026-12-04T02:18:08.283806Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-medium-term-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "30304383-ace4-44fc-a995-61b74717e607",
+    "chunk_id": "d5c06056-061e-4101-a7c7-0b28119bf63c",
     "text": "Expense ratio is 0.83%. Exit load policy: Exit load of 1%, if redeemed within 1 Year. Minimum SIP investment is ₹1000. Minimum lump-sum investment is ₹1000. Taxation: Returns are taxed as per your Income Tax slab.",
     "metadata": {
       "operations": {
@@ -237,14 +237,14 @@
         "launch_date": null,
         "taxation": "Returns are taxed as per your Income Tax slab."
       },
-      "last_scraped_at": "2026-12-02T23:01:18.938635Z",
+      "last_scraped_at": "2026-12-04T02:18:08.283806Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-medium-term-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "7d6533fa-8b63-4bb9-ab80-b3be00b9f501",
+    "chunk_id": "4edbe341-2b59-4d30-a7b2-fec00716847b",
     "text": "Top holdings include: GOVERNMENT OF INDIA 37426 GOI 11MY36 6.94 FV RS 100 (17.81%), Repo (6.25%), Net Receivables (3.73%), NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 26C 7.27 BD 23FB29 FVRS1LAC (3.66%), NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 26A 6.66 BD 12OT28 FVRS1LAC (3.34%), HINDUJA LEYLAND FINANCE LIMITED 9.25 NCD 09JL31 FVRS1LAC (3.24%), CHOLAMANDALAM INVESTMENT AND FINANCE COMPANY LIMITED SR SD79 8.66 NCD 23FB33 FVRS1LAC (3.02%), HDFC Bank Ltd (15-Jan-2027) (2.95%), NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 26F 7.44 BD 17JL29 FVRS1LAC (2.93%), OXYZO FINANCIAL SERVICES LIMITED 9.9 NCD 13MR29 FVRS1LAC (2.66%).",
     "metadata": {
       "top_holdings": [
@@ -310,14 +310,14 @@
         }
       ],
       "turnover_ratio": null,
-      "last_scraped_at": "2026-12-02T23:01:18.938635Z",
+      "last_scraped_at": "2026-12-04T02:18:08.283806Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-medium-term-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "e87041ba-4ae3-49ee-882a-2aa07bc61ae9",
+    "chunk_id": "67370f17-69f4-4c20-9f58-dcf2b458032d",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -325,38 +325,38 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:01:18.938635Z",
+      "last_scraped_at": "2026-12-04T02:18:08.283806Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-medium-term-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "9116b843-a58a-46e6-9ee0-68072c4467c9",
-    "text": "Aditya Birla Sun Life PSU Equity Fund Direct Growth is a Equity mutual fund scheme from Aditya Birla Sun Life Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-02 is ₹41.44.",
+    "chunk_id": "26df2f62-714f-4238-af7a-90db5529f2de",
+    "text": "Aditya Birla Sun Life PSU Equity Fund Direct Growth is a Equity mutual fund scheme from Aditya Birla Sun Life Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-03 is ₹41.18.",
     "metadata": {
       "fund_id": "INF209KB1O82",
       "amc_name": "Aditya Birla Sun Life Mutual Fund",
       "benchmark_name": "BSE PSU Total Return Index",
       "riskometer": "Very High",
       "nav": {
-        "value": 41.44,
-        "date": "2026-12-02"
+        "value": 41.18,
+        "date": "2026-12-03"
       },
-      "last_scraped_at": "2026-12-02T23:01:45.363821Z",
+      "last_scraped_at": "2026-12-04T02:18:36.843132Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "7bd39ab4-1234-4769-98ed-c95370f2691b",
-    "text": "1Y returns: 10.27%. 3Y annualised returns: 17.24%. 5Y annualised returns: 23.77%. Since inception returns: 16.04%. Compared with category 1Y average 5.81%. category 3Y average 28.28%. category 5Y average 29.79%.",
+    "chunk_id": "7b19eb9f-4ccb-41ca-b2bd-53d055cfc2a0",
+    "text": "1Y returns: 11.30%. 3Y annualised returns: 16.98%. 5Y annualised returns: 23.72%. Since inception returns: 16.04%. Compared with category 1Y average 5.81%. category 3Y average 28.28%. category 5Y average 29.79%.",
     "metadata": {
       "returns": {
-        "one_year": 10.27,
-        "three_year": 17.24,
-        "five_year": 23.77,
+        "one_year": 11.3,
+        "three_year": 16.98,
+        "five_year": 23.72,
         "since_inception": 16.04,
         "benchmark_one_year": null,
         "benchmark_three_year": null,
@@ -365,14 +365,14 @@
         "category_avg_three_year": 28.28070290393152,
         "category_avg_five_year": 29.78700324101245
       },
-      "last_scraped_at": "2026-12-02T23:01:45.363821Z",
+      "last_scraped_at": "2026-12-04T02:18:36.843132Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "e1a3f091-f1f0-40c0-ba84-4f20cce50c4f",
+    "chunk_id": "4b7c28fb-cf25-4674-9eb3-d9e6be730ce8",
     "text": "Risk level: Very High. Standard deviation: 22.80. Sharpe ratio: 0.61. Alpha: 0.09. Beta: 0.95.",
     "metadata": {
       "risk": {
@@ -382,14 +382,14 @@
         "beta": 0.95,
         "alpha": 0.09
       },
-      "last_scraped_at": "2026-12-02T23:01:45.363821Z",
+      "last_scraped_at": "2026-12-04T02:18:36.843132Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "89daadd0-454a-4327-ab41-6e33e016e64d",
+    "chunk_id": "c70d1245-cc20-4ade-817a-cfc56af1f641",
     "text": "Expense ratio is 0.73%. Exit load policy: Exit load of 1% if redeemed within 30 days. Minimum SIP investment is ₹100. Minimum lump-sum investment is ₹500. Taxation: If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
     "metadata": {
       "operations": {
@@ -403,14 +403,14 @@
         "launch_date": null,
         "taxation": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
       },
-      "last_scraped_at": "2026-12-02T23:01:45.363821Z",
+      "last_scraped_at": "2026-12-04T02:18:36.843132Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "38560a09-a98c-4348-9fcf-912b819a396d",
+    "chunk_id": "c8fa382b-4991-4c41-8d2b-a0dd1fb9f76f",
     "text": "Top holdings include: State Bank of India (17.24%), NTPC Ltd (7.31%), Power Grid Corporation of India Ltd (6.56%), Bharat Heavy Electricals Ltd (6.32%), Union Bank of India (5.13%), Bank of Maharashtra (4.65%), Bharat Electronics Ltd (4.63%), GAIL (India) Ltd (3.85%), PNB Housing Finance Ltd (3.64%), Life Insurance Corporation of India (3.42%).",
     "metadata": {
       "top_holdings": [
@@ -476,14 +476,14 @@
         }
       ],
       "turnover_ratio": 11,
-      "last_scraped_at": "2026-12-02T23:01:45.363821Z",
+      "last_scraped_at": "2026-12-04T02:18:36.843132Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "3e48b2ac-fc8c-4d0e-b02e-41c9bb3104a1",
+    "chunk_id": "6376392a-9f5c-4aba-adc2-8f57eed6157f",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -491,37 +491,37 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:01:45.363821Z",
+      "last_scraped_at": "2026-12-04T02:18:36.843132Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "62963a85-fcb2-46c1-b049-1d0ef019c906",
-    "text": "Aditya Birla Sun Life Silver ETF FoF Direct Growth is a Commodity mutual fund scheme from Aditya Birla Sun Life Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-02 is ₹23.49.",
+    "chunk_id": "010e9de8-b8b6-4775-b6e4-aa8997364017",
+    "text": "Aditya Birla Sun Life Silver ETF FoF Direct Growth is a Commodity mutual fund scheme from Aditya Birla Sun Life Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-03 is ₹24.29.",
     "metadata": {
       "fund_id": "INF209KB16F2",
       "amc_name": "Aditya Birla Sun Life Mutual Fund",
       "benchmark_name": "Domestic Price of Silver",
       "riskometer": "Very High",
       "nav": {
-        "value": 23.4898,
-        "date": "2026-12-02"
+        "value": 24.2877,
+        "date": "2026-12-03"
       },
-      "last_scraped_at": "2026-12-02T23:01:04.345813Z",
+      "last_scraped_at": "2026-12-04T02:17:52.373422Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "cc932bbf-4fe3-4f7c-88d6-dc5c74243191",
-    "text": "1Y returns: -13.14%. 3Y annualised returns: 23.89%. Compared with category 1Y average 154.77%. category 3Y average 47.07%.",
+    "chunk_id": "031503a5-d51f-46b1-a7d8-4b8e4313c0dd",
+    "text": "1Y returns: -12.32%. 3Y annualised returns: 25.25%. Compared with category 1Y average 154.77%. category 3Y average 47.07%.",
     "metadata": {
       "returns": {
-        "one_year": -13.14,
-        "three_year": 23.89,
+        "one_year": -12.32,
+        "three_year": 25.25,
         "five_year": null,
         "since_inception": null,
         "benchmark_one_year": null,
@@ -531,14 +531,14 @@
         "category_avg_three_year": 47.07059763331896,
         "category_avg_five_year": null
       },
-      "last_scraped_at": "2026-12-02T23:01:04.345813Z",
+      "last_scraped_at": "2026-12-04T02:17:52.373422Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "d4d9922a-b549-41ee-a7ab-65b01909978a",
+    "chunk_id": "76a58f3b-67b9-4ba1-a324-afb433756089",
     "text": "Risk level: Very High. Standard deviation: 41.40. Sharpe ratio: 0.58. Alpha: 0.16. Beta: 0.87.",
     "metadata": {
       "risk": {
@@ -548,14 +548,14 @@
         "beta": 0.87,
         "alpha": 0.16
       },
-      "last_scraped_at": "2026-12-02T23:01:04.345813Z",
+      "last_scraped_at": "2026-12-04T02:17:52.373422Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "e908685a-9188-4ceb-b77a-20a185a6fab1",
+    "chunk_id": "6d50e0ca-1e8d-4f54-967d-92cf5c8e00a0",
     "text": "Expense ratio is 0.32%. Exit load policy: Exit load of 0.5% if redeemed within 30 days. Minimum SIP investment is ₹100. Minimum lump-sum investment is ₹100. Taxation: If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%.",
     "metadata": {
       "operations": {
@@ -569,14 +569,14 @@
         "launch_date": null,
         "taxation": "If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%."
       },
-      "last_scraped_at": "2026-12-02T23:01:04.345813Z",
+      "last_scraped_at": "2026-12-04T02:17:52.373422Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "22401191-b0bf-448d-9be1-2fdb767b1f1e",
+    "chunk_id": "afb2d3a9-5001-4764-bee1-54af22be9256",
     "text": "Top holdings include: Aditya Birla Sun Life Silver ETF-Growth (100.03%), Repo (0.18%), Net Payables (-0.21%).",
     "metadata": {
       "top_holdings": [
@@ -600,14 +600,14 @@
         }
       ],
       "turnover_ratio": 19,
-      "last_scraped_at": "2026-12-02T23:01:04.345813Z",
+      "last_scraped_at": "2026-12-04T02:17:52.373422Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "5653051f-95aa-409a-842c-89505b5f4590",
+    "chunk_id": "093b6129-ed8d-460b-831c-ed56e5d46206",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -615,14 +615,14 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:01:04.345813Z",
+      "last_scraped_at": "2026-12-04T02:17:52.373422Z",
       "source_urls": [
         "https://groww.in/mutual-funds/aditya-birla-sun-life-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "3a7bb229-1082-47b6-bb54-10be63c7ae06",
+    "chunk_id": "2497a954-07d3-4bf2-82dc-023085401f3b",
     "text": "Axis Silver FoF Direct Growth is a Commodity mutual fund scheme from Axis Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-02 is ₹26.07.",
     "metadata": {
       "fund_id": "INF846K015J4",
@@ -640,7 +640,7 @@
     }
   },
   {
-    "chunk_id": "ed79808d-3b5f-4c76-869f-1f4a800bdff0",
+    "chunk_id": "4bdb6055-676d-49c5-8891-a2d196e27e88",
     "text": "1Y returns: -12.04%. 3Y annualised returns: 24.26%. Compared with category 1Y average 154.77%. category 3Y average 47.07%.",
     "metadata": {
       "returns": {
@@ -662,7 +662,7 @@
     }
   },
   {
-    "chunk_id": "9596991b-49c3-4cbc-9831-228fc112ed97",
+    "chunk_id": "6acff000-d119-454b-9141-2d7576dea699",
     "text": "Risk level: Very High. Standard deviation: 40.98. Sharpe ratio: 0.60. Alpha: 0.70. Beta: 0.86.",
     "metadata": {
       "risk": {
@@ -679,7 +679,7 @@
     }
   },
   {
-    "chunk_id": "1aec6a6d-e7bc-4ada-907b-4cf53096ab2a",
+    "chunk_id": "668144cb-60b0-4814-a1cc-7b9e88b9cbe5",
     "text": "Expense ratio is 0.14%. Exit load policy: Exit load of 0.25%, if redeemed within 7 days. Minimum SIP investment is ₹100. Minimum lump-sum investment is ₹100. Taxation: If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%.",
     "metadata": {
       "operations": {
@@ -700,7 +700,7 @@
     }
   },
   {
-    "chunk_id": "fcfa18ac-0e00-4460-83b2-a1d3049c32d4",
+    "chunk_id": "4e7fa880-65a6-4176-85a9-9617e697f5fb",
     "text": "Top holdings include: Axis Silver ETF Regular-Growth (99.86%), Others CBLO (0.47%), Net Payables (-0.33%).",
     "metadata": {
       "top_holdings": [
@@ -731,7 +731,7 @@
     }
   },
   {
-    "chunk_id": "03aed76f-8006-45a2-a420-9efc39b8cdb8",
+    "chunk_id": "808f065f-8a61-49c0-82bf-23fe2353a207",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -746,31 +746,31 @@
     }
   },
   {
-    "chunk_id": "40250ada-2fca-4758-9105-7b355b6e69d3",
-    "text": "DSP Credit Risk Fund Direct Plan Growth is a Debt mutual fund scheme from DSP Mutual Fund with a risk level rated as High. Latest NAV as of 2026-12-02 is ₹61.32.",
+    "chunk_id": "9ad954ac-cc36-44f9-a760-3eab263141b3",
+    "text": "DSP Credit Risk Fund Direct Plan Growth is a Debt mutual fund scheme from DSP Mutual Fund with a risk level rated as High. Latest NAV as of 2026-12-03 is ₹61.36.",
     "metadata": {
       "fund_id": "INF740K01OS4",
       "amc_name": "DSP Mutual Fund",
       "benchmark_name": "CRISIL Credit Risk Debt B-II Index",
       "riskometer": "High",
       "nav": {
-        "value": 61.319,
-        "date": "2026-12-02"
+        "value": 61.3565,
+        "date": "2026-12-03"
       },
-      "last_scraped_at": "2026-12-02T23:01:07.275488Z",
+      "last_scraped_at": "2026-12-04T02:17:55.619930Z",
       "source_urls": [
         "https://groww.in/mutual-funds/dsp-credit-risk-fund-direct-plan-growth"
       ]
     }
   },
   {
-    "chunk_id": "e4249e35-f0dd-4ab3-bc36-ecfe222bb6b0",
-    "text": "1Y returns: 10.47%. 3Y annualised returns: 13.67%. 5Y annualised returns: 13.40%. Since inception returns: 7.05%. Compared with category 1Y average 10.26%. category 3Y average 8.66%. category 5Y average 9.04%.",
+    "chunk_id": "2ed72704-cb3f-498c-8c2e-e135b7945e2e",
+    "text": "1Y returns: 10.54%. 3Y annualised returns: 13.68%. 5Y annualised returns: 13.42%. Since inception returns: 7.05%. Compared with category 1Y average 10.26%. category 3Y average 8.66%. category 5Y average 9.04%.",
     "metadata": {
       "returns": {
-        "one_year": 10.47,
-        "three_year": 13.67,
-        "five_year": 13.4,
+        "one_year": 10.54,
+        "three_year": 13.68,
+        "five_year": 13.42,
         "since_inception": 7.05,
         "benchmark_one_year": null,
         "benchmark_three_year": null,
@@ -779,14 +779,14 @@
         "category_avg_three_year": 8.660538129768607,
         "category_avg_five_year": 9.041288232241179
       },
-      "last_scraped_at": "2026-12-02T23:01:07.275488Z",
+      "last_scraped_at": "2026-12-04T02:17:55.619930Z",
       "source_urls": [
         "https://groww.in/mutual-funds/dsp-credit-risk-fund-direct-plan-growth"
       ]
     }
   },
   {
-    "chunk_id": "3b930638-ee6c-41b0-b4a9-1cd4f4888e67",
+    "chunk_id": "b90b86bf-b4c0-4ade-ae2a-433c6658665d",
     "text": "Risk level: High. Standard deviation: 6.24. Sharpe ratio: 1.22.",
     "metadata": {
       "risk": {
@@ -796,14 +796,14 @@
         "beta": null,
         "alpha": null
       },
-      "last_scraped_at": "2026-12-02T23:01:07.275488Z",
+      "last_scraped_at": "2026-12-04T02:17:55.619930Z",
       "source_urls": [
         "https://groww.in/mutual-funds/dsp-credit-risk-fund-direct-plan-growth"
       ]
     }
   },
   {
-    "chunk_id": "ed7c84df-87f0-41ee-8475-66257dc1c489",
+    "chunk_id": "1292f282-8bbe-4c9d-ab0a-d97046dc3798",
     "text": "Expense ratio is 0.42%. Exit load policy: Exit load of 3%, if redeemed within 12 months. Minimum SIP investment is ₹100. Minimum lump-sum investment is ₹100. Taxation: Returns are taxed as per your Income Tax slab.",
     "metadata": {
       "operations": {
@@ -817,14 +817,14 @@
         "launch_date": null,
         "taxation": "Returns are taxed as per your Income Tax slab."
       },
-      "last_scraped_at": "2026-12-02T23:01:07.275488Z",
+      "last_scraped_at": "2026-12-04T02:17:55.619930Z",
       "source_urls": [
         "https://groww.in/mutual-funds/dsp-credit-risk-fund-direct-plan-growth"
       ]
     }
   },
   {
-    "chunk_id": "f8e94908-97e8-4801-ba62-d2f0fa6d2be5",
+    "chunk_id": "2971f674-61c9-4db5-9f2a-543d12bfac5e",
     "text": "Top holdings include: Reverse Repo (11.09%), GMR AIRPORTS LIMITED 5 BD 13AG28 FVRS1LAC (8.18%), GOVERNMENT OF INDIA 37426 GOI 11MY36 6.94 FV RS 100 (7.44%), NUVOCO VISTAS CORPORATION LIMITED 7.7 NCD 18SP28 FVRS1LAC (7.39%), KOTAK MAHINDRA BANK LIMITED CD 04FEB27 (7.30%), ADITYA BIRLA DIGITAL FASHION VENTURES LIMITED SR I 9 NCD 20JL29 FVRS1LAC (5.98%), ADANI AIRPORT HOLDINGS LIMITED 8.45 NCD 12FB29 FVRS1LAC (5.92%), JTPM METAL TRADERS LIMITED NCD 30AP30 FVRS1LAC (4.81%), TATA HOUSING DEVELOPMENT COMPANY LIMITED SR I 7.51 NCD 08DC28 FVRS1LAC (4.65%), ADITYA BIRLA RENEWABLES LIMITED 8.6 NCD 24SP27 FVRS1LAC (4.49%).",
     "metadata": {
       "top_holdings": [
@@ -890,14 +890,14 @@
         }
       ],
       "turnover_ratio": null,
-      "last_scraped_at": "2026-12-02T23:01:07.275488Z",
+      "last_scraped_at": "2026-12-04T02:17:55.619930Z",
       "source_urls": [
         "https://groww.in/mutual-funds/dsp-credit-risk-fund-direct-plan-growth"
       ]
     }
   },
   {
-    "chunk_id": "a7ed19fd-80af-4e02-96d4-782a50f6b19f",
+    "chunk_id": "ac61f56d-2025-46c6-a2c7-07239a5480b7",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -905,38 +905,38 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:01:07.275488Z",
+      "last_scraped_at": "2026-12-04T02:17:55.619930Z",
       "source_urls": [
         "https://groww.in/mutual-funds/dsp-credit-risk-fund-direct-plan-growth"
       ]
     }
   },
   {
-    "chunk_id": "bc2d2b51-4b67-4bac-ac71-b11a51745414",
-    "text": "HDFC Aggressive Hybrid Fund Direct Plan Growth is a Hybrid mutual fund scheme from HDFC Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-02 is ₹130.62.",
+    "chunk_id": "aa33250d-8b20-401b-a07c-711474b0661d",
+    "text": "HDFC Aggressive Hybrid Fund Direct Plan Growth is a Hybrid mutual fund scheme from HDFC Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-03 is ₹130.65.",
     "metadata": {
       "fund_id": "INF179K01XZ1",
       "amc_name": "HDFC Mutual Fund",
       "benchmark_name": "NIFTY 50 Hybrid Composite Debt 65:35 Index",
       "riskometer": "Very High",
       "nav": {
-        "value": 130.618,
-        "date": "2026-12-02"
+        "value": 130.646,
+        "date": "2026-12-03"
       },
-      "last_scraped_at": "2026-12-02T23:01:34.379530Z",
+      "last_scraped_at": "2026-12-04T02:18:24.768883Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-premier-multi-cap-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "7a7d4b99-3bc2-4367-a919-b09f2e7c25a1",
-    "text": "1Y returns: -0.31%. 3Y annualised returns: 8.16%. 5Y annualised returns: 9.45%. Since inception returns: 11.80%. Compared with category 1Y average 4.72%. category 3Y average 14.31%. category 5Y average 13.94%.",
+    "chunk_id": "fd1469f0-8271-4a60-afff-1ee1455775a2",
+    "text": "1Y returns: -0.35%. 3Y annualised returns: 8.16%. 5Y annualised returns: 9.55%. Since inception returns: 11.80%. Compared with category 1Y average 4.72%. category 3Y average 14.31%. category 5Y average 13.94%.",
     "metadata": {
       "returns": {
-        "one_year": -0.31,
+        "one_year": -0.35,
         "three_year": 8.16,
-        "five_year": 9.45,
+        "five_year": 9.55,
         "since_inception": 11.8,
         "benchmark_one_year": null,
         "benchmark_three_year": null,
@@ -945,14 +945,14 @@
         "category_avg_three_year": 14.31110204180801,
         "category_avg_five_year": 13.941004134645727
       },
-      "last_scraped_at": "2026-12-02T23:01:34.379530Z",
+      "last_scraped_at": "2026-12-04T02:18:24.768883Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-premier-multi-cap-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "78f10716-3439-4d2b-9468-12551dd9ec00",
+    "chunk_id": "b7ec8a67-29b8-4ec3-ac1b-41c90837206b",
     "text": "Risk level: Very High. Standard deviation: 12.06. Sharpe ratio: 0.29. Beta: 1.06.",
     "metadata": {
       "risk": {
@@ -962,14 +962,14 @@
         "beta": 1.06,
         "alpha": null
       },
-      "last_scraped_at": "2026-12-02T23:01:34.379530Z",
+      "last_scraped_at": "2026-12-04T02:18:24.768883Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-premier-multi-cap-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "caa019a7-026f-4b6b-a2ab-baa263e6ab3e",
+    "chunk_id": "8d0dbaa4-1fb6-4a59-b2ab-1351a837640d",
     "text": "Expense ratio is 1.12%. Exit load policy: Exit Load for units in excess of 15% of the investment,1% will be charged for redemption within 1 year. Minimum SIP investment is ₹100. Minimum lump-sum investment is ₹100. Taxation: If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
     "metadata": {
       "operations": {
@@ -983,14 +983,14 @@
         "launch_date": null,
         "taxation": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
       },
-      "last_scraped_at": "2026-12-02T23:01:34.379530Z",
+      "last_scraped_at": "2026-12-04T02:18:24.768883Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-premier-multi-cap-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "2e502a9d-8dfd-48e2-954f-85f98a82b1a9",
+    "chunk_id": "23896c68-40d8-48cd-b271-61480bdf9aa0",
     "text": "Top holdings include: HDFC Bank Ltd (8.07%), ICICI Bank Ltd (6.39%), Reliance Industries Ltd (4.12%), Axis Bank Ltd (3.20%), Kotak Mahindra Bank Ltd (3.03%), State Bank of India (2.89%), Maruti Suzuki India Ltd (2.37%), Infosys Ltd (2.26%), Larsen & Toubro Ltd (2.23%), Repo (2.03%).",
     "metadata": {
       "top_holdings": [
@@ -1056,14 +1056,14 @@
         }
       ],
       "turnover_ratio": 2,
-      "last_scraped_at": "2026-12-02T23:01:34.379530Z",
+      "last_scraped_at": "2026-12-04T02:18:24.768883Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-premier-multi-cap-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "5c47aaa1-5167-4887-a9e2-d76711d0af57",
+    "chunk_id": "40a06aac-b2a2-4d3d-9592-cc4eac797711",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -1071,37 +1071,37 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:01:34.379530Z",
+      "last_scraped_at": "2026-12-04T02:18:24.768883Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-premier-multi-cap-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "55a515e5-7c5c-46bd-b8bc-c854a41d978a",
-    "text": "HDFC Income Plus Arbitrage Active FoF Direct Growth is a Hybrid mutual fund scheme from HDFC Mutual Fund with a risk level rated as Moderate. Latest NAV as of 2026-12-02 is ₹46.13.",
+    "chunk_id": "9dde6806-e5da-4e1b-9900-e262e2ad9e6f",
+    "text": "HDFC Income Plus Arbitrage Active FoF Direct Growth is a Hybrid mutual fund scheme from HDFC Mutual Fund with a risk level rated as Moderate. Latest NAV as of 2026-12-03 is ₹46.12.",
     "metadata": {
       "fund_id": "INF179KA1SC5",
       "amc_name": "HDFC Mutual Fund",
       "benchmark_name": "NIFTY 50 Hybrid Composite Debt 65:35 Index",
       "riskometer": "Moderate",
       "nav": {
-        "value": 46.1252,
-        "date": "2026-12-02"
+        "value": 46.1223,
+        "date": "2026-12-03"
       },
-      "last_scraped_at": "2026-12-02T23:01:10.084906Z",
+      "last_scraped_at": "2026-12-04T02:17:58.637015Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-i-come-plus-arbitrage-active-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "f455fd74-1bbc-4af8-b9bb-b80acf5ae5f4",
-    "text": "1Y returns: 4.98%. 3Y annualised returns: 7.69%. 5Y annualised returns: 10.32%. Since inception returns: 10.91%. Compared with category 1Y average 7.37%.",
+    "chunk_id": "181a6669-49cd-421a-84f0-13127595914a",
+    "text": "1Y returns: 4.94%. 3Y annualised returns: 7.68%. 5Y annualised returns: 10.32%. Since inception returns: 10.91%. Compared with category 1Y average 7.37%.",
     "metadata": {
       "returns": {
-        "one_year": 4.98,
-        "three_year": 7.69,
+        "one_year": 4.94,
+        "three_year": 7.68,
         "five_year": 10.32,
         "since_inception": 10.91,
         "benchmark_one_year": null,
@@ -1111,14 +1111,14 @@
         "category_avg_three_year": null,
         "category_avg_five_year": null
       },
-      "last_scraped_at": "2026-12-02T23:01:10.084906Z",
+      "last_scraped_at": "2026-12-04T02:17:58.637015Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-i-come-plus-arbitrage-active-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "27a8fa7b-2017-467a-b819-c39bc5f48b4d",
+    "chunk_id": "71270829-70b7-414c-877d-ac51a8217542",
     "text": "Risk level: Moderate. Standard deviation: 4.76. Sharpe ratio: 0.47.",
     "metadata": {
       "risk": {
@@ -1128,14 +1128,14 @@
         "beta": null,
         "alpha": null
       },
-      "last_scraped_at": "2026-12-02T23:01:10.084906Z",
+      "last_scraped_at": "2026-12-04T02:17:58.637015Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-i-come-plus-arbitrage-active-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "d5dc148e-bba9-4e6b-b992-e7b59790a92b",
+    "chunk_id": "b9a825d6-9128-4b84-abf1-0962fec16ff1",
     "text": "Expense ratio is 0.02%. Exit load policy: Nil Minimum SIP investment is ₹100. Minimum lump-sum investment is ₹100. Taxation: Returns are taxed as per your Income Tax slab.",
     "metadata": {
       "operations": {
@@ -1149,14 +1149,14 @@
         "launch_date": null,
         "taxation": "Returns are taxed as per your Income Tax slab."
       },
-      "last_scraped_at": "2026-12-02T23:01:10.084906Z",
+      "last_scraped_at": "2026-12-04T02:17:58.637015Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-i-come-plus-arbitrage-active-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "2256ad5c-115b-437e-b345-40eaebd6f278",
+    "chunk_id": "4b62be75-835f-41ed-a4e6-e78909c3f02a",
     "text": "Top holdings include: HDFC Medium Term Opportunities Direct Plan-Growth (44.51%), HDFC Arbitrage Fund Direct-Growth (37.33%), HDFC Money Market Fund Direct-Growth (17.39%), Repo (0.84%), Net Payables (-0.07%).",
     "metadata": {
       "top_holdings": [
@@ -1192,14 +1192,14 @@
         }
       ],
       "turnover_ratio": 39,
-      "last_scraped_at": "2026-12-02T23:01:10.084906Z",
+      "last_scraped_at": "2026-12-04T02:17:58.637015Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-i-come-plus-arbitrage-active-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "723ca882-7abb-49b3-bd5d-326cbfa4616b",
+    "chunk_id": "a5625cca-e2e8-4379-b048-bbab9c553a49",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -1207,37 +1207,37 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:01:10.084906Z",
+      "last_scraped_at": "2026-12-04T02:17:58.637015Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-i-come-plus-arbitrage-active-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "b01778e8-e90e-4b0f-8650-ca9834b42bfa",
-    "text": "HDFC Silver ETF FoF Direct Growth is a Commodity mutual fund scheme from HDFC Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-02 is ₹25.02.",
+    "chunk_id": "b80b7b90-08c3-4539-8e50-4d15ddb904f1",
+    "text": "HDFC Silver ETF FoF Direct Growth is a Commodity mutual fund scheme from HDFC Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-03 is ₹25.82.",
     "metadata": {
       "fund_id": "INF179KC1DU7",
       "amc_name": "HDFC Mutual Fund",
       "benchmark_name": "Domestic Price of Silver",
       "riskometer": "Very High",
       "nav": {
-        "value": 25.0179,
-        "date": "2026-12-02"
+        "value": 25.8219,
+        "date": "2026-12-03"
       },
-      "last_scraped_at": "2026-12-02T23:00:51.872016Z",
+      "last_scraped_at": "2026-12-04T02:17:07.323578Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "fbe8077c-88a4-4f5b-b1ef-55101346f52f",
-    "text": "1Y returns: -13.01%. 3Y annualised returns: 24.01%. Compared with category 1Y average 154.77%. category 3Y average 47.07%.",
+    "chunk_id": "b414b873-24ca-45f8-836d-c76d42e617a6",
+    "text": "1Y returns: -12.56%. 3Y annualised returns: 25.30%. Compared with category 1Y average 154.77%. category 3Y average 47.07%.",
     "metadata": {
       "returns": {
-        "one_year": -13.01,
-        "three_year": 24.01,
+        "one_year": -12.56,
+        "three_year": 25.3,
         "five_year": null,
         "since_inception": null,
         "benchmark_one_year": null,
@@ -1247,14 +1247,14 @@
         "category_avg_three_year": 47.07059763331896,
         "category_avg_five_year": null
       },
-      "last_scraped_at": "2026-12-02T23:00:51.872016Z",
+      "last_scraped_at": "2026-12-04T02:17:07.323578Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "76bd64e1-ea9c-4e71-9699-d26ff66752d8",
+    "chunk_id": "a46d5bca-edd2-496c-b880-62f97d26acf5",
     "text": "Risk level: Very High. Standard deviation: 43.01. Sharpe ratio: 0.58. Alpha: -0.26. Beta: 0.91.",
     "metadata": {
       "risk": {
@@ -1264,14 +1264,14 @@
         "beta": 0.91,
         "alpha": -0.26
       },
-      "last_scraped_at": "2026-12-02T23:00:51.872016Z",
+      "last_scraped_at": "2026-12-04T02:17:07.323578Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "7688fc5c-d45d-47b7-8103-c0b2bb0def7a",
+    "chunk_id": "06030a3d-6125-49ec-9704-98b24848bca0",
     "text": "Expense ratio is 0.22%. Exit load policy: Exit load of 1%, if redeemed within 15 days. Minimum SIP investment is ₹100. Minimum lump-sum investment is ₹100. Taxation: If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%.",
     "metadata": {
       "operations": {
@@ -1285,14 +1285,14 @@
         "launch_date": null,
         "taxation": "If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%."
       },
-      "last_scraped_at": "2026-12-02T23:00:51.872016Z",
+      "last_scraped_at": "2026-12-04T02:17:07.323578Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "18688763-f73b-45a5-bb12-02dd87aab5ab",
+    "chunk_id": "6822cdaf-2aba-47bd-b34a-d7cbe9ba28b7",
     "text": "Top holdings include: HDFC Silver ETF Regular - Growth (99.87%), Repo (0.23%), Net Payables (-0.10%).",
     "metadata": {
       "top_holdings": [
@@ -1316,14 +1316,14 @@
         }
       ],
       "turnover_ratio": null,
-      "last_scraped_at": "2026-12-02T23:00:51.872016Z",
+      "last_scraped_at": "2026-12-04T02:17:07.323578Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "fe3adb33-da3d-4093-8b26-b131912ba9ad",
+    "chunk_id": "b9f77bad-2599-400c-96b2-4b74f8dd0cce",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -1331,38 +1331,38 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:00:51.872016Z",
+      "last_scraped_at": "2026-12-04T02:17:07.323578Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "298fd5ef-5bf4-4be1-993e-401253ba85ee",
-    "text": "HSBC Credit Risk Fund Direct Growth is a Debt mutual fund scheme from HSBC Mutual Fund with a risk level rated as High. Latest NAV as of 2026-12-02 is ₹38.08.",
+    "chunk_id": "aba9c5d9-ab8e-40ab-a0bf-e3438c0875c2",
+    "text": "HSBC Credit Risk Fund Direct Growth is a Debt mutual fund scheme from HSBC Mutual Fund with a risk level rated as High. Latest NAV as of 2026-12-03 is ₹38.11.",
     "metadata": {
       "fund_id": "INF917K01UH8",
       "amc_name": "HSBC Mutual Fund",
       "benchmark_name": "NIFTY Credit Risk Bond Index B-II",
       "riskometer": "High",
       "nav": {
-        "value": 38.0817,
-        "date": "2026-12-02"
+        "value": 38.1061,
+        "date": "2026-12-03"
       },
-      "last_scraped_at": "2026-12-02T23:01:15.754198Z",
+      "last_scraped_at": "2026-12-04T02:18:04.887986Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hsbc-credit-risk-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "33e7f3e7-af33-4941-8756-df741acf91cd",
-    "text": "1Y returns: 5.79%. 3Y annualised returns: 11.57%. 5Y annualised returns: 9.07%. Compared with category 1Y average 10.26%. category 3Y average 8.66%. category 5Y average 9.04%.",
+    "chunk_id": "68f47a4b-f786-4bb9-9e05-b2708f4b2e26",
+    "text": "1Y returns: 5.85%. 3Y annualised returns: 11.58%. 5Y annualised returns: 9.08%. Compared with category 1Y average 10.26%. category 3Y average 8.66%. category 5Y average 9.04%.",
     "metadata": {
       "returns": {
-        "one_year": 5.79,
-        "three_year": 11.57,
-        "five_year": 9.07,
+        "one_year": 5.85,
+        "three_year": 11.58,
+        "five_year": 9.08,
         "since_inception": null,
         "benchmark_one_year": null,
         "benchmark_three_year": null,
@@ -1371,14 +1371,14 @@
         "category_avg_three_year": 8.660538129768607,
         "category_avg_five_year": 9.041288232241179
       },
-      "last_scraped_at": "2026-12-02T23:01:15.754198Z",
+      "last_scraped_at": "2026-12-04T02:18:04.887986Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hsbc-credit-risk-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "1dfcfebf-cb1a-499a-a338-85a97b6c4e2e",
+    "chunk_id": "ed97263f-26cf-4d5e-9162-3b74d9e769be",
     "text": "Risk level: High. Standard deviation: 6.91. Sharpe ratio: 0.83.",
     "metadata": {
       "risk": {
@@ -1388,14 +1388,14 @@
         "beta": null,
         "alpha": null
       },
-      "last_scraped_at": "2026-12-02T23:01:15.754198Z",
+      "last_scraped_at": "2026-12-04T02:18:04.887986Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hsbc-credit-risk-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "43631c15-27b4-4e90-a079-34f162140520",
+    "chunk_id": "ecfbaa9f-7225-4e5a-9ff7-1c0f28879e38",
     "text": "Expense ratio is 0.84%. Exit load policy: Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 1 Year. Minimum SIP investment is ₹1000. Minimum lump-sum investment is ₹5000. Taxation: Returns are taxed as per your Income Tax slab.",
     "metadata": {
       "operations": {
@@ -1409,14 +1409,14 @@
         "launch_date": null,
         "taxation": "Returns are taxed as per your Income Tax slab."
       },
-      "last_scraped_at": "2026-12-02T23:01:15.754198Z",
+      "last_scraped_at": "2026-12-04T02:18:04.887986Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hsbc-credit-risk-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "5edef851-0f74-48bc-a696-fb8507defbb1",
+    "chunk_id": "f9f1c459-dcf9-47a2-b2e8-d445dc20e453",
     "text": "Top holdings include: NUVOCO VISTAS CORPORATION LIMITED 7.7 NCD 18SP28 FVRS1LAC (7.95%), GOVERNMENT OF INDIA 36232 GOI 21JL30 6.01 FV RS 100 (6.71%), JTPM METAL TRADERS LIMITED NCD 30AP30 FVRS1LAC (6.16%), NIRMA LIMITED SR VII TR C 8.50 NCD 07AP27 FVRS1LAC (6.04%), POWER FINANCE CORPORATION LIMITED SR 259A 6.96 BD 02MR28 FVRS1LAC (5.89%), Power Grid Corpn. Of India Ltd. 7.2 09/08/2027 (5.77%), ADITYA BIRLA RENEWABLES LIMITED 8.6 NCD 24SP27 FVRS1LAC (5.75%), GODREJ SEEDS & GENETICS LIMITED SR 2 STRPP 7.68 NCD 28AP28 FVRS1LAC (5.73%), JSW Kalinga Steel Ltd. (4.75%), GMR AIRPORTS LIMITED 5 BD 13FB27 FVRS1LAC (3.75%).",
     "metadata": {
       "top_holdings": [
@@ -1482,14 +1482,14 @@
         }
       ],
       "turnover_ratio": null,
-      "last_scraped_at": "2026-12-02T23:01:15.754198Z",
+      "last_scraped_at": "2026-12-04T02:18:04.887986Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hsbc-credit-risk-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "ba7ba71f-c5d8-47c0-ae9b-aaf308652296",
+    "chunk_id": "b10326f7-ece2-4ffe-8991-519b4994aa0d",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -1497,37 +1497,37 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:01:15.754198Z",
+      "last_scraped_at": "2026-12-04T02:18:04.887986Z",
       "source_urls": [
         "https://groww.in/mutual-funds/hsbc-credit-risk-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "5bb5378f-20a2-4b85-ba15-537f41fda660",
-    "text": "ICICI Prudential PSU Equity Fund Direct Growth is a Equity mutual fund scheme from ICICI Prudential Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-02 is ₹23.46.",
+    "chunk_id": "d0ba2ab3-d618-49f8-affb-22b42c44d0ac",
+    "text": "ICICI Prudential PSU Equity Fund Direct Growth is a Equity mutual fund scheme from ICICI Prudential Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-03 is ₹23.39.",
     "metadata": {
       "fund_id": "INF109KC12I5",
       "amc_name": "ICICI Prudential Mutual Fund",
       "benchmark_name": "BSE PSU Total Return Index",
       "riskometer": "Very High",
       "nav": {
-        "value": 23.46,
-        "date": "2026-12-02"
+        "value": 23.39,
+        "date": "2026-12-03"
       },
-      "last_scraped_at": "2026-12-02T23:01:48.163956Z",
+      "last_scraped_at": "2026-12-04T02:18:40.951534Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "f1698a15-05b8-4320-a764-5f5e5fdb544e",
-    "text": "1Y returns: 6.15%. 3Y annualised returns: 17.55%. Compared with category 1Y average 5.81%. category 3Y average 28.28%. category 5Y average 29.79%.",
+    "chunk_id": "1b55d6fc-aed6-4d9c-aadd-5f3aaa81da19",
+    "text": "1Y returns: 6.95%. 3Y annualised returns: 17.42%. Compared with category 1Y average 5.81%. category 3Y average 28.28%. category 5Y average 29.79%.",
     "metadata": {
       "returns": {
-        "one_year": 6.15,
-        "three_year": 17.55,
+        "one_year": 6.95,
+        "three_year": 17.42,
         "five_year": null,
         "since_inception": null,
         "benchmark_one_year": null,
@@ -1537,14 +1537,14 @@
         "category_avg_three_year": 28.28070290393152,
         "category_avg_five_year": 29.78700324101245
       },
-      "last_scraped_at": "2026-12-02T23:01:48.163956Z",
+      "last_scraped_at": "2026-12-04T02:18:40.951534Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "b16bfc26-686c-4356-b1c5-78c7c863e7e9",
+    "chunk_id": "5a6d9534-c8d9-4a9c-a390-496e610c6480",
     "text": "Risk level: Very High. Standard deviation: 20.00. Sharpe ratio: 0.68. Alpha: 1.42. Beta: 0.84.",
     "metadata": {
       "risk": {
@@ -1554,14 +1554,14 @@
         "beta": 0.84,
         "alpha": 1.42
       },
-      "last_scraped_at": "2026-12-02T23:01:48.163956Z",
+      "last_scraped_at": "2026-12-04T02:18:40.951534Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "3e9a36f2-8b88-486f-8dda-dbe2feb9daac",
+    "chunk_id": "9162672a-9340-4c93-a1e2-6b67b10de870",
     "text": "Expense ratio is 1.27%. Exit load policy: Exit Load 1% if redeem before 1 month from the date of allotment. Minimum SIP investment is ₹100. Minimum lump-sum investment is ₹5000. Taxation: If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
     "metadata": {
       "operations": {
@@ -1575,14 +1575,14 @@
         "launch_date": null,
         "taxation": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
       },
-      "last_scraped_at": "2026-12-02T23:01:48.163956Z",
+      "last_scraped_at": "2026-12-04T02:18:40.951534Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "f8570d13-9a34-404b-b0f3-a48847a7e8cc",
+    "chunk_id": "0612ff96-0b3e-495a-9ccd-422989407f9d",
     "text": "Top holdings include: State Bank of India (17.10%), NTPC Ltd (9.49%), Power Grid Corporation of India Ltd (8.30%), Coal India Ltd (5.26%), Life Insurance Corporation of India (4.96%), Indian Oil Corporation Ltd (4.73%), Repo (4.72%), Bharat Electronics Ltd (4.21%), Oil & Natural Gas Corporation Ltd (4.12%), Bharat Petroleum Corporation Ltd (3.19%).",
     "metadata": {
       "top_holdings": [
@@ -1648,14 +1648,14 @@
         }
       ],
       "turnover_ratio": 104,
-      "last_scraped_at": "2026-12-02T23:01:48.163956Z",
+      "last_scraped_at": "2026-12-04T02:18:40.951534Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "b9f7e8f0-82db-4643-aa1a-9eb25fa941e9",
+    "chunk_id": "a682a596-ed16-43b2-bb7a-881e6e4a21cf",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -1663,38 +1663,38 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:01:48.163956Z",
+      "last_scraped_at": "2026-12-04T02:18:40.951534Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "f805ef67-6ea9-474a-b7e5-d4c40cb97b8b",
-    "text": "ICICI Prudential Retirement Fund Hybrid Aggressive Plan Direct Growth is a Hybrid mutual fund scheme from ICICI Prudential Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-02 is ₹30.94.",
+    "chunk_id": "e9efcb6b-cc90-4777-a1ce-f3074559e660",
+    "text": "ICICI Prudential Retirement Fund Hybrid Aggressive Plan Direct Growth is a Hybrid mutual fund scheme from ICICI Prudential Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-03 is ₹31.01.",
     "metadata": {
       "fund_id": "INF109KC1TW4",
       "amc_name": "ICICI Prudential Mutual Fund",
       "benchmark_name": "CRISIL Hybrid 35+65 Aggressive Index",
       "riskometer": "Very High",
       "nav": {
-        "value": 30.94,
-        "date": "2026-12-02"
+        "value": 31.01,
+        "date": "2026-12-03"
       },
-      "last_scraped_at": "2026-12-02T23:01:27.642767Z",
+      "last_scraped_at": "2026-12-04T02:18:17.870658Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-retirement-fund-hybrid-aggressive-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "98e5e8fc-57c4-4f20-a3b6-f0bb918f062a",
-    "text": "1Y returns: 2.82%. 3Y annualised returns: 15.22%. 5Y annualised returns: 14.38%. Since inception returns: 13.83%. Compared with category 1Y average 4.72%. category 3Y average 14.31%. category 5Y average 13.94%.",
+    "chunk_id": "64937eda-7b36-4c34-be66-04a055ee8c26",
+    "text": "1Y returns: 3.71%. 3Y annualised returns: 15.29%. 5Y annualised returns: 14.57%. Since inception returns: 13.83%. Compared with category 1Y average 4.72%. category 3Y average 14.31%. category 5Y average 13.94%.",
     "metadata": {
       "returns": {
-        "one_year": 2.82,
-        "three_year": 15.22,
-        "five_year": 14.38,
+        "one_year": 3.71,
+        "three_year": 15.29,
+        "five_year": 14.57,
         "since_inception": 13.83,
         "benchmark_one_year": null,
         "benchmark_three_year": null,
@@ -1703,14 +1703,14 @@
         "category_avg_three_year": 14.31110204180801,
         "category_avg_five_year": 13.941004134645727
       },
-      "last_scraped_at": "2026-12-02T23:01:27.642767Z",
+      "last_scraped_at": "2026-12-04T02:18:17.870658Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-retirement-fund-hybrid-aggressive-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "e69e3139-b5ff-426f-b891-d25299c69c27",
+    "chunk_id": "e3d5fa6d-8926-41c6-a231-54b3357db995",
     "text": "Risk level: Very High. Standard deviation: 14.10. Sharpe ratio: 0.72. Beta: 1.29.",
     "metadata": {
       "risk": {
@@ -1720,14 +1720,14 @@
         "beta": 1.29,
         "alpha": null
       },
-      "last_scraped_at": "2026-12-02T23:01:27.642767Z",
+      "last_scraped_at": "2026-12-04T02:18:17.870658Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-retirement-fund-hybrid-aggressive-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "feb688d0-160f-429e-902f-9bd200278116",
+    "chunk_id": "44c3e5aa-c205-4479-b156-d0b46693e084",
     "text": "Expense ratio is 1.21%. Exit load policy: Nil Minimum SIP investment is ₹100. Minimum lump-sum investment is ₹5000. Taxation: If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
     "metadata": {
       "operations": {
@@ -1741,14 +1741,14 @@
         "launch_date": null,
         "taxation": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
       },
-      "last_scraped_at": "2026-12-02T23:01:27.642767Z",
+      "last_scraped_at": "2026-12-04T02:18:17.870658Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-retirement-fund-hybrid-aggressive-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "6849090d-19b9-4e62-bd94-2748f8b7237d",
+    "chunk_id": "ae22c9b1-14cc-48ca-9c99-04e9f1e6da99",
     "text": "Top holdings include: Life Insurance Corporation of India (4.42%), Repo (3.61%), Bharti Airtel Ltd (2.99%), GOVERNMENT OF INDIA 37426 GOI 11MY36 6.94 FV RS 100 (2.88%), Mahindra & Mahindra Ltd (2.55%), VEDANTA LIMITED SR I 9.31 NCD 03DC27 FVRS1LAC (2.47%), Polycab India Ltd (2.39%), Titan Company Ltd (2.34%), HDFC Bank Ltd (2.33%), Samvardhana Motherson International Ltd (2.26%).",
     "metadata": {
       "top_holdings": [
@@ -1814,14 +1814,14 @@
         }
       ],
       "turnover_ratio": 63,
-      "last_scraped_at": "2026-12-02T23:01:27.642767Z",
+      "last_scraped_at": "2026-12-04T02:18:17.870658Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-retirement-fund-hybrid-aggressive-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "f0d15125-6524-4080-91e4-11286b47ba7b",
+    "chunk_id": "7435d492-30a8-4d09-a493-6bd0afe28b51",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -1829,37 +1829,37 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:01:27.642767Z",
+      "last_scraped_at": "2026-12-04T02:18:17.870658Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-retirement-fund-hybrid-aggressive-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "3e0da72f-d0cf-419e-9f03-dfe8d71f2576",
-    "text": "ICICI Prudential Silver ETF FoF Direct Growth is a Commodity mutual fund scheme from ICICI Prudential Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-02 is ₹23.14.",
+    "chunk_id": "1a03f94a-f9eb-4ebb-8b7e-0e88f5ea02f1",
+    "text": "ICICI Prudential Silver ETF FoF Direct Growth is a Commodity mutual fund scheme from ICICI Prudential Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-03 is ₹23.88.",
     "metadata": {
       "fund_id": "INF109KC1Y98",
       "amc_name": "ICICI Prudential Mutual Fund",
       "benchmark_name": "Domestic Price of Silver",
       "riskometer": "Very High",
       "nav": {
-        "value": 23.1449,
-        "date": "2026-12-02"
+        "value": 23.8828,
+        "date": "2026-12-03"
       },
-      "last_scraped_at": "2026-12-02T23:00:58.413719Z",
+      "last_scraped_at": "2026-12-04T02:17:40.557080Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "534cae8b-6550-488e-9618-25bbc5f0cd48",
-    "text": "1Y returns: -12.90%. 3Y annualised returns: 23.92%. Compared with category 1Y average 154.77%. category 3Y average 47.07%.",
+    "chunk_id": "db4c1cad-fc61-4b58-87b4-5af4e9500fd5",
+    "text": "1Y returns: -12.34%. 3Y annualised returns: 25.19%. Compared with category 1Y average 154.77%. category 3Y average 47.07%.",
     "metadata": {
       "returns": {
-        "one_year": -12.9,
-        "three_year": 23.92,
+        "one_year": -12.34,
+        "three_year": 25.19,
         "five_year": null,
         "since_inception": null,
         "benchmark_one_year": null,
@@ -1869,14 +1869,14 @@
         "category_avg_three_year": 47.07059763331896,
         "category_avg_five_year": null
       },
-      "last_scraped_at": "2026-12-02T23:00:58.413719Z",
+      "last_scraped_at": "2026-12-04T02:17:40.557080Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "eac6c397-9225-4a67-af56-5134c15684c9",
+    "chunk_id": "30e2b059-b8ca-426d-9ac8-513ad19f8b23",
     "text": "Risk level: Very High. Standard deviation: 40.65. Sharpe ratio: 0.59. Alpha: 0.52. Beta: 0.85.",
     "metadata": {
       "risk": {
@@ -1886,14 +1886,14 @@
         "beta": 0.85,
         "alpha": 0.52
       },
-      "last_scraped_at": "2026-12-02T23:00:58.413719Z",
+      "last_scraped_at": "2026-12-04T02:17:40.557080Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "1e1b5244-b0c9-4837-9e19-e40cd50d8ff9",
+    "chunk_id": "4265c2a9-d514-48a5-94ae-2b95326602d7",
     "text": "Expense ratio is 0.20%. Exit load policy: Exit load of 1% If redeemed within 15 days. Minimum SIP investment is ₹100. Minimum lump-sum investment is ₹100. Taxation: If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%.",
     "metadata": {
       "operations": {
@@ -1907,14 +1907,14 @@
         "launch_date": null,
         "taxation": "If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%."
       },
-      "last_scraped_at": "2026-12-02T23:00:58.413719Z",
+      "last_scraped_at": "2026-12-04T02:17:40.557080Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "57f07882-d580-452e-bec1-0549f2faa005",
+    "chunk_id": "f9f67b55-7422-4d2c-bf02-8138f7e05f8f",
     "text": "Top holdings include: ICICI Prudential Silver ETF - Growth (99.87%), Repo (0.38%), Net Payables (-0.25%).",
     "metadata": {
       "top_holdings": [
@@ -1938,14 +1938,14 @@
         }
       ],
       "turnover_ratio": null,
-      "last_scraped_at": "2026-12-02T23:00:58.413719Z",
+      "last_scraped_at": "2026-12-04T02:17:40.557080Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "d680bb3c-c515-41e7-994f-a2ea196c0485",
+    "chunk_id": "bf6fd8cd-76b8-4294-a0d0-060032b70fba",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -1953,38 +1953,38 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:00:58.413719Z",
+      "last_scraped_at": "2026-12-04T02:17:40.557080Z",
       "source_urls": [
         "https://groww.in/mutual-funds/icici-prudential-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "b05dac30-808e-496c-8cfa-fc05434bf210",
-    "text": "Invesco India PSU Equity Fund Direct Growth is a Equity mutual fund scheme from Invesco Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-02 is ₹77.30.",
+    "chunk_id": "ef3d1df1-b61e-4fe2-a01a-627776916b18",
+    "text": "Invesco India PSU Equity Fund Direct Growth is a Equity mutual fund scheme from Invesco Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-03 is ₹77.20.",
     "metadata": {
       "fund_id": "INF205K01NG5",
       "amc_name": "Invesco Mutual Fund",
       "benchmark_name": "BSE PSU Total Return Index",
       "riskometer": "Very High",
       "nav": {
-        "value": 77.3,
-        "date": "2026-12-02"
+        "value": 77.2,
+        "date": "2026-12-03"
       },
-      "last_scraped_at": "2026-12-02T23:01:42.637189Z",
+      "last_scraped_at": "2026-12-04T02:18:33.958440Z",
       "source_urls": [
         "https://groww.in/mutual-funds/invesco-india-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "681b3857-f07d-47e1-94c4-69d4499f9b97",
-    "text": "1Y returns: -0.73%. 3Y annualised returns: 16.20%. 5Y annualised returns: 21.15%. Since inception returns: 11.34%. Compared with category 1Y average 5.81%. category 3Y average 28.28%. category 5Y average 29.79%.",
+    "chunk_id": "0971db16-b311-4eba-ab1a-2a4a31cd7004",
+    "text": "1Y returns: 0.78%. 3Y annualised returns: 16.13%. 5Y annualised returns: 21.20%. Since inception returns: 11.34%. Compared with category 1Y average 5.81%. category 3Y average 28.28%. category 5Y average 29.79%.",
     "metadata": {
       "returns": {
-        "one_year": -0.73,
-        "three_year": 16.2,
-        "five_year": 21.15,
+        "one_year": 0.78,
+        "three_year": 16.13,
+        "five_year": 21.2,
         "since_inception": 11.34,
         "benchmark_one_year": null,
         "benchmark_three_year": null,
@@ -1993,14 +1993,14 @@
         "category_avg_three_year": 28.28070290393152,
         "category_avg_five_year": 29.78700324101245
       },
-      "last_scraped_at": "2026-12-02T23:01:42.637189Z",
+      "last_scraped_at": "2026-12-04T02:18:33.958440Z",
       "source_urls": [
         "https://groww.in/mutual-funds/invesco-india-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "df5bd1dd-2990-4bb8-848c-7f1f17b6863c",
+    "chunk_id": "e6e98bc4-762f-4c55-9851-cf4d62ca1a30",
     "text": "Risk level: Very High. Standard deviation: 23.80. Sharpe ratio: 0.55. Alpha: -0.97. Beta: 0.98.",
     "metadata": {
       "risk": {
@@ -2010,14 +2010,14 @@
         "beta": 0.98,
         "alpha": -0.97
       },
-      "last_scraped_at": "2026-12-02T23:01:42.637189Z",
+      "last_scraped_at": "2026-12-04T02:18:33.958440Z",
       "source_urls": [
         "https://groww.in/mutual-funds/invesco-india-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "627c7adc-8334-4434-a7d8-409872f0ceb8",
+    "chunk_id": "37caf23f-8db9-4b05-b9da-8696640d98ed",
     "text": "Expense ratio is 1.18%. Exit load policy: Exit load for units in excess of 10% of the investment, 1% will be charged for redemption within 1 year. Minimum SIP investment is ₹100. Minimum lump-sum investment is ₹1000. Taxation: If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
     "metadata": {
       "operations": {
@@ -2031,14 +2031,14 @@
         "launch_date": null,
         "taxation": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
       },
-      "last_scraped_at": "2026-12-02T23:01:42.637189Z",
+      "last_scraped_at": "2026-12-04T02:18:33.958440Z",
       "source_urls": [
         "https://groww.in/mutual-funds/invesco-india-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "0257fde9-f926-4d45-bb2f-2b981cf03aa0",
+    "chunk_id": "67f9f6d8-d984-4457-9b95-6ef2945f5e80",
     "text": "Top holdings include: Hindustan Aeronautics Ltd (8.27%), State Bank of India (8.05%), Indian Bank (6.39%), Bharat Electronics Ltd (5.66%), Dredging Corporation Of India Ltd (5.38%), Bharat Petroleum Corporation Ltd (4.69%), Container Corporation Of India Ltd (4.17%), BEML Ltd (4.06%), SBI Life Insurance Company Ltd (4.00%), Honeywell Automation India Ltd (3.63%).",
     "metadata": {
       "top_holdings": [
@@ -2104,14 +2104,14 @@
         }
       ],
       "turnover_ratio": 23,
-      "last_scraped_at": "2026-12-02T23:01:42.637189Z",
+      "last_scraped_at": "2026-12-04T02:18:33.958440Z",
       "source_urls": [
         "https://groww.in/mutual-funds/invesco-india-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "60366203-db84-4dbf-b646-f9285c07fcd8",
+    "chunk_id": "0bade4cc-64f9-4866-86f9-147a04615311",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -2119,37 +2119,37 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:01:42.637189Z",
+      "last_scraped_at": "2026-12-04T02:18:33.958440Z",
       "source_urls": [
         "https://groww.in/mutual-funds/invesco-india-psu-equity-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "ada31b1a-62b2-49f0-9dcb-0357afc25abb",
-    "text": "Motilal Oswal BSE Enhanced Value Index Fund Direct Growth is a Equity mutual fund scheme from Motilal Oswal Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-02 is ₹27.32.",
+    "chunk_id": "4e0e4f99-7afd-49d2-9f94-8183cbca4fa3",
+    "text": "Motilal Oswal BSE Enhanced Value Index Fund Direct Growth is a Equity mutual fund scheme from Motilal Oswal Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-03 is ₹27.15.",
     "metadata": {
       "fund_id": "INF247L01BF2",
       "amc_name": "Motilal Oswal Mutual Fund",
       "benchmark_name": "BSE Enhanced Value Total Return Index",
       "riskometer": "Very High",
       "nav": {
-        "value": 27.3218,
-        "date": "2026-12-02"
+        "value": 27.1476,
+        "date": "2026-12-03"
       },
-      "last_scraped_at": "2026-12-02T23:01:37.233678Z",
+      "last_scraped_at": "2026-12-04T02:18:27.645475Z",
       "source_urls": [
         "https://groww.in/mutual-funds/motilal-oswal-bse-enhanced-value-index-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "89aeb775-8d8a-4e24-afcd-94ccc6454fd7",
-    "text": "1Y returns: -0.46%. 3Y annualised returns: 16.15%. Compared with category 1Y average 4.80%. category 3Y average 19.16%. category 5Y average 18.84%.",
+    "chunk_id": "09094bf9-df32-45b0-ad38-eea351004e26",
+    "text": "1Y returns: 0.06%. 3Y annualised returns: 15.89%. Compared with category 1Y average 4.80%. category 3Y average 19.16%. category 5Y average 18.84%.",
     "metadata": {
       "returns": {
-        "one_year": -0.46,
-        "three_year": 16.15,
+        "one_year": 0.06,
+        "three_year": 15.89,
         "five_year": null,
         "since_inception": null,
         "benchmark_one_year": null,
@@ -2159,14 +2159,14 @@
         "category_avg_three_year": 19.158903875509584,
         "category_avg_five_year": 18.837934652497328
       },
-      "last_scraped_at": "2026-12-02T23:01:37.233678Z",
+      "last_scraped_at": "2026-12-04T02:18:27.645475Z",
       "source_urls": [
         "https://groww.in/mutual-funds/motilal-oswal-bse-enhanced-value-index-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "810f1617-23f7-434d-ad04-5353c503ce6d",
+    "chunk_id": "b48e9404-c8cf-4c8a-a079-29452b49d0ca",
     "text": "Risk level: Very High. Standard deviation: 21.27. Sharpe ratio: 0.60. Alpha: 5.40. Beta: 1.13.",
     "metadata": {
       "risk": {
@@ -2176,14 +2176,14 @@
         "beta": 1.13,
         "alpha": 5.4
       },
-      "last_scraped_at": "2026-12-02T23:01:37.233678Z",
+      "last_scraped_at": "2026-12-04T02:18:27.645475Z",
       "source_urls": [
         "https://groww.in/mutual-funds/motilal-oswal-bse-enhanced-value-index-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "658a240b-64e0-4b90-a11a-72233af59b8b",
+    "chunk_id": "64835c28-a877-459a-b1ed-8a52a0115370",
     "text": "Expense ratio is 0.52%. Exit load policy: Exit Load: 1%- If redeemed on or before 15 days from the date of allotment. Minimum SIP investment is ₹500. Minimum lump-sum investment is ₹500. Taxation: If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
     "metadata": {
       "operations": {
@@ -2197,14 +2197,14 @@
         "launch_date": null,
         "taxation": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
       },
-      "last_scraped_at": "2026-12-02T23:01:37.233678Z",
+      "last_scraped_at": "2026-12-04T02:18:27.645475Z",
       "source_urls": [
         "https://groww.in/mutual-funds/motilal-oswal-bse-enhanced-value-index-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "db60d4f8-d112-4869-982e-a6b2326763b8",
+    "chunk_id": "7269ffc5-0abd-47fb-b050-3d31ef647636",
     "text": "Top holdings include: Oil & Natural Gas Corporation Ltd (7.23%), Indian Oil Corporation Ltd (7.19%), State Bank of India (7.18%), Bharat Petroleum Corporation Ltd (6.93%), Coal India Ltd (6.75%), Tata Motors Ltd (6.53%), Hindalco Industries Ltd (6.52%), Life Insurance Corporation of India (4.91%), GAIL (India) Ltd (4.72%), Steel Authority Of India Ltd (4.11%).",
     "metadata": {
       "top_holdings": [
@@ -2270,14 +2270,14 @@
         }
       ],
       "turnover_ratio": 37,
-      "last_scraped_at": "2026-12-02T23:01:37.233678Z",
+      "last_scraped_at": "2026-12-04T02:18:27.645475Z",
       "source_urls": [
         "https://groww.in/mutual-funds/motilal-oswal-bse-enhanced-value-index-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "bf793751-de9c-439a-8763-414f42091ec6",
+    "chunk_id": "4f33e8ec-2b6c-496d-8a2f-eac388f9861f",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -2285,38 +2285,38 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:01:37.233678Z",
+      "last_scraped_at": "2026-12-04T02:18:27.645475Z",
       "source_urls": [
         "https://groww.in/mutual-funds/motilal-oswal-bse-enhanced-value-index-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "532a5591-2f68-4178-9458-9a7c6945be9c",
-    "text": "Nippon India Multi Asset Allocation Fund Direct Growth is a Hybrid mutual fund scheme from Nippon India Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-01 is ₹26.84.",
+    "chunk_id": "3b16218e-0568-48ca-905f-221b4ef25ccd",
+    "text": "Nippon India Multi Asset Allocation Fund Direct Growth is a Hybrid mutual fund scheme from Nippon India Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-02 is ₹26.71.",
     "metadata": {
       "fund_id": "INF204KB19V4",
       "amc_name": "Nippon India Mutual Fund",
       "benchmark_name": null,
       "riskometer": "Very High",
       "nav": {
-        "value": 26.841,
-        "date": "2026-12-01"
+        "value": 26.713,
+        "date": "2026-12-02"
       },
-      "last_scraped_at": "2026-12-02T23:01:30.739451Z",
+      "last_scraped_at": "2026-12-04T02:18:20.863703Z",
       "source_urls": [
         "https://groww.in/mutual-funds/nippon-india-multi-asset-allocation-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "f0e0db54-ccbf-4227-8082-d583b50d3816",
-    "text": "1Y returns: 5.77%. 3Y annualised returns: 16.62%. 5Y annualised returns: 15.20%. Since inception returns: 31.90%. Compared with category 1Y average 15.09%. category 3Y average 17.81%. category 5Y average 16.11%.",
+    "chunk_id": "9d303fe3-7336-430f-a517-7b0c3759dbcd",
+    "text": "1Y returns: 5.66%. 3Y annualised returns: 16.41%. 5Y annualised returns: 14.95%. Since inception returns: 31.90%. Compared with category 1Y average 15.09%. category 3Y average 17.81%. category 5Y average 16.11%.",
     "metadata": {
       "returns": {
-        "one_year": 5.77,
-        "three_year": 16.62,
-        "five_year": 15.2,
+        "one_year": 5.66,
+        "three_year": 16.41,
+        "five_year": 14.95,
         "since_inception": 31.9,
         "benchmark_one_year": null,
         "benchmark_three_year": null,
@@ -2325,14 +2325,14 @@
         "category_avg_three_year": 17.808079513027074,
         "category_avg_five_year": 16.11038377499498
       },
-      "last_scraped_at": "2026-12-02T23:01:30.739451Z",
+      "last_scraped_at": "2026-12-04T02:18:20.863703Z",
       "source_urls": [
         "https://groww.in/mutual-funds/nippon-india-multi-asset-allocation-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "40be1764-8917-4f16-9907-496462bb17ff",
+    "chunk_id": "146ace7e-3c01-44a6-8341-c0ab72be8d5c",
     "text": "Risk level: Very High. Standard deviation: 9.91. Sharpe ratio: 1.09.",
     "metadata": {
       "risk": {
@@ -2342,14 +2342,14 @@
         "beta": null,
         "alpha": null
       },
-      "last_scraped_at": "2026-12-02T23:01:30.739451Z",
+      "last_scraped_at": "2026-12-04T02:18:20.863703Z",
       "source_urls": [
         "https://groww.in/mutual-funds/nippon-india-multi-asset-allocation-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "bd41c23a-6cec-4b83-9ba3-da7ace496ca1",
+    "chunk_id": "46350c03-0e71-4d2a-b761-c2453df16507",
     "text": "Expense ratio is 0.48%. Exit load policy: Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 12 months. Minimum SIP investment is ₹100. Minimum lump-sum investment is ₹5000. Taxation: If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%.",
     "metadata": {
       "operations": {
@@ -2363,14 +2363,14 @@
         "launch_date": null,
         "taxation": "If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%."
       },
-      "last_scraped_at": "2026-12-02T23:01:30.739451Z",
+      "last_scraped_at": "2026-12-04T02:18:20.863703Z",
       "source_urls": [
         "https://groww.in/mutual-funds/nippon-india-multi-asset-allocation-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "bb0fbf06-6374-4033-974d-9e68739878ba",
+    "chunk_id": "1d4c2529-3b55-4f28-a726-632594d36a9d",
     "text": "Top holdings include: Nippon India ETF Gold BeES IDCW (7.51%), Repo (5.15%), IShares MSCI World ETF (4.44%), ICICI Bank Ltd (3.63%), HDFC Bank Ltd (3.48%), Axis Bank Ltd (2.40%), Nippon India Silver ETF - Growth (2.23%), Zomato Ltd (1.77%), Cash Margin (1.74%), State Bank of India (1.69%).",
     "metadata": {
       "top_holdings": [
@@ -2436,14 +2436,14 @@
         }
       ],
       "turnover_ratio": 139,
-      "last_scraped_at": "2026-12-02T23:01:30.739451Z",
+      "last_scraped_at": "2026-12-04T02:18:20.863703Z",
       "source_urls": [
         "https://groww.in/mutual-funds/nippon-india-multi-asset-allocation-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "7882a10e-e3d8-4cea-b882-26a51e80800e",
+    "chunk_id": "a8a032bb-75d9-4c94-8219-6a3557064b64",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -2451,37 +2451,37 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:01:30.739451Z",
+      "last_scraped_at": "2026-12-04T02:18:20.863703Z",
       "source_urls": [
         "https://groww.in/mutual-funds/nippon-india-multi-asset-allocation-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "c0a41210-acb8-4782-a0a4-939137c4e2ee",
-    "text": "Nippon India Silver ETF FoF Direct Growth is a Commodity mutual fund scheme from Nippon India Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-02 is ₹23.03.",
+    "chunk_id": "7fc4fe9c-4e7f-4b6e-bc49-0b4350ffadf3",
+    "text": "Nippon India Silver ETF FoF Direct Growth is a Commodity mutual fund scheme from Nippon India Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-03 is ₹23.79.",
     "metadata": {
       "fund_id": "INF204KC1378",
       "amc_name": "Nippon India Mutual Fund",
       "benchmark_name": "Domestic Price of Silver Index",
       "riskometer": "Very High",
       "nav": {
-        "value": 23.0342,
-        "date": "2026-12-02"
+        "value": 23.7856,
+        "date": "2026-12-03"
       },
-      "last_scraped_at": "2026-12-02T23:01:01.327145Z",
+      "last_scraped_at": "2026-12-04T02:17:49.366615Z",
       "source_urls": [
         "https://groww.in/mutual-funds/nippon-india-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "816a8bd7-10a4-4920-b6a7-3d6abeaec31f",
-    "text": "1Y returns: -13.22%. 3Y annualised returns: 23.63%. Compared with category 1Y average 154.77%. category 3Y average 47.07%.",
+    "chunk_id": "b70aec39-1391-45ae-86e4-ca00f27acc9d",
+    "text": "1Y returns: -12.73%. 3Y annualised returns: 24.93%. Compared with category 1Y average 154.77%. category 3Y average 47.07%.",
     "metadata": {
       "returns": {
-        "one_year": -13.22,
-        "three_year": 23.63,
+        "one_year": -12.73,
+        "three_year": 24.93,
         "five_year": null,
         "since_inception": null,
         "benchmark_one_year": null,
@@ -2491,14 +2491,14 @@
         "category_avg_three_year": 47.07059763331896,
         "category_avg_five_year": null
       },
-      "last_scraped_at": "2026-12-02T23:01:01.327145Z",
+      "last_scraped_at": "2026-12-04T02:17:49.366615Z",
       "source_urls": [
         "https://groww.in/mutual-funds/nippon-india-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "c3ca59f2-8bc7-4bc8-8ea4-7f94684aaad3",
+    "chunk_id": "256730ff-9896-4e73-aafe-708b3446349e",
     "text": "Risk level: Very High. Standard deviation: 46.23. Sharpe ratio: 0.56. Alpha: -1.44. Beta: 0.98.",
     "metadata": {
       "risk": {
@@ -2508,14 +2508,14 @@
         "beta": 0.98,
         "alpha": -1.44
       },
-      "last_scraped_at": "2026-12-02T23:01:01.327145Z",
+      "last_scraped_at": "2026-12-04T02:17:49.366615Z",
       "source_urls": [
         "https://groww.in/mutual-funds/nippon-india-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "6c289c35-f9e0-4ba2-9d0b-f488ddc91916",
+    "chunk_id": "ac97254d-ea73-48d3-b8ea-48c311752a3b",
     "text": "Expense ratio is 0.22%. Exit load policy: Exit load of 1% if redeemed within 15 days. Minimum SIP investment is ₹100. Minimum lump-sum investment is ₹100. Taxation: If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%.",
     "metadata": {
       "operations": {
@@ -2529,14 +2529,14 @@
         "launch_date": null,
         "taxation": "If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%."
       },
-      "last_scraped_at": "2026-12-02T23:01:01.327145Z",
+      "last_scraped_at": "2026-12-04T02:17:49.366615Z",
       "source_urls": [
         "https://groww.in/mutual-funds/nippon-india-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "7fbdc0ab-df16-42da-b1ea-79e95397d798",
+    "chunk_id": "382e829b-9921-4ecc-b304-824c1fa01bcf",
     "text": "Top holdings include: Nippon India Silver ETF - Growth (100.00%), Repo (0.23%), Others Mrgn Money (0.00%), Net Payables (-0.23%).",
     "metadata": {
       "top_holdings": [
@@ -2566,14 +2566,14 @@
         }
       ],
       "turnover_ratio": 17,
-      "last_scraped_at": "2026-12-02T23:01:01.327145Z",
+      "last_scraped_at": "2026-12-04T02:17:49.366615Z",
       "source_urls": [
         "https://groww.in/mutual-funds/nippon-india-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "9726a8e4-82f1-4dd5-818f-e49deb9055a8",
+    "chunk_id": "1a809eec-c5f0-49a2-b7a0-91f635d6bb70",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -2581,38 +2581,38 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:01:01.327145Z",
+      "last_scraped_at": "2026-12-04T02:17:49.366615Z",
       "source_urls": [
         "https://groww.in/mutual-funds/nippon-india-silver-etf-fof-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "a5a6c7f2-6453-4ed0-8e27-1b7c8e1e8890",
-    "text": "Quant Multi Asset Allocation Fund Direct Growth is a Hybrid mutual fund scheme from Quant Mutual Fund with a risk level rated as High. Latest NAV as of 2026-12-01 is ₹174.34.",
+    "chunk_id": "db95a035-6679-4fb2-b58b-fbdac1ee72ea",
+    "text": "Quant Multi Asset Allocation Fund Direct Growth is a Hybrid mutual fund scheme from Quant Mutual Fund with a risk level rated as High. Latest NAV as of 2026-12-02 is ₹173.65.",
     "metadata": {
       "fund_id": "INF966L01580",
       "amc_name": "Quant Mutual Fund",
       "benchmark_name": "Groww Debt Benchmark",
       "riskometer": "High",
       "nav": {
-        "value": 174.3408,
-        "date": "2026-12-01"
+        "value": 173.6521,
+        "date": "2026-12-02"
       },
-      "last_scraped_at": "2026-12-02T23:01:24.638369Z",
+      "last_scraped_at": "2026-12-04T02:18:14.672090Z",
       "source_urls": [
         "https://groww.in/mutual-funds/quant-multi-asset-allocation-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "65f50eed-ef07-428b-953e-20f5d44b74ff",
-    "text": "1Y returns: 5.12%. 3Y annualised returns: 17.79%. 5Y annualised returns: 17.60%. Since inception returns: 9.86%. Compared with category 1Y average 15.09%. category 3Y average 17.81%. category 5Y average 16.11%.",
+    "chunk_id": "49c53572-0412-4638-8643-e1b00d9536e2",
+    "text": "1Y returns: 5.04%. 3Y annualised returns: 17.62%. 5Y annualised returns: 17.28%. Since inception returns: 9.86%. Compared with category 1Y average 15.09%. category 3Y average 17.81%. category 5Y average 16.11%.",
     "metadata": {
       "returns": {
-        "one_year": 5.12,
-        "three_year": 17.79,
-        "five_year": 17.6,
+        "one_year": 5.04,
+        "three_year": 17.62,
+        "five_year": 17.28,
         "since_inception": 9.86,
         "benchmark_one_year": null,
         "benchmark_three_year": null,
@@ -2621,14 +2621,14 @@
         "category_avg_three_year": 17.808079513027074,
         "category_avg_five_year": 16.11038377499498
       },
-      "last_scraped_at": "2026-12-02T23:01:24.638369Z",
+      "last_scraped_at": "2026-12-04T02:18:14.672090Z",
       "source_urls": [
         "https://groww.in/mutual-funds/quant-multi-asset-allocation-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "627bb68f-87c8-41ab-9572-73426164e43d",
+    "chunk_id": "7ea31069-cbe9-40a0-b317-1bcfc4bce864",
     "text": "Risk level: High. Standard deviation: 11.69. Sharpe ratio: 1.03. Beta: 0.76.",
     "metadata": {
       "risk": {
@@ -2638,14 +2638,14 @@
         "beta": 0.76,
         "alpha": null
       },
-      "last_scraped_at": "2026-12-02T23:01:24.638369Z",
+      "last_scraped_at": "2026-12-04T02:18:14.672090Z",
       "source_urls": [
         "https://groww.in/mutual-funds/quant-multi-asset-allocation-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "e083107f-fb17-4937-b129-a6cb4055f179",
+    "chunk_id": "70d29db9-4a78-40b6-80be-0b62a11ac937",
     "text": "Expense ratio is 1.17%. Exit load policy: Exit load of 1%, if redeemed within 15 days. Minimum SIP investment is ₹1000. Minimum lump-sum investment is ₹5000. Taxation: If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%.",
     "metadata": {
       "operations": {
@@ -2659,14 +2659,14 @@
         "launch_date": null,
         "taxation": "If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%."
       },
-      "last_scraped_at": "2026-12-02T23:01:24.638369Z",
+      "last_scraped_at": "2026-12-04T02:18:14.672090Z",
       "source_urls": [
         "https://groww.in/mutual-funds/quant-multi-asset-allocation-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "c6a21fd7-3812-46ee-8a96-ef17f06bd8e6",
+    "chunk_id": "59b5bddd-3caf-4c01-8db3-bfc424dd53ba",
     "text": "Top holdings include: Net Current Assets (15.74%), Bharti Airtel Ltd (9.31%), Nippon India ETF Gold BeES IDCW (7.96%), Quant Silver ETF-Growth (7.43%), Jio Platforms Ltd (6.31%), Adani Green Energy Ltd (6.18%), Adani Enterprises Ltd (6.05%), GOLD MINI (100 GRAMS) COMMODITY JUNE      2020 FUTURE (5.76%), ICICI Bank Ltd (5.44%), Indus Towers Ltd (4.60%).",
     "metadata": {
       "top_holdings": [
@@ -2732,14 +2732,14 @@
         }
       ],
       "turnover_ratio": 0,
-      "last_scraped_at": "2026-12-02T23:01:24.638369Z",
+      "last_scraped_at": "2026-12-04T02:18:14.672090Z",
       "source_urls": [
         "https://groww.in/mutual-funds/quant-multi-asset-allocation-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "c6b0de93-bed3-4086-a0e4-2bf770044601",
+    "chunk_id": "b2b5c6d2-80a8-43c3-96b0-b955078ae551",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -2747,38 +2747,38 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:01:24.638369Z",
+      "last_scraped_at": "2026-12-04T02:18:14.672090Z",
       "source_urls": [
         "https://groww.in/mutual-funds/quant-multi-asset-allocation-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "9b75ffcc-c3b9-4c1a-b135-c11501141e14",
-    "text": "SBI Children's Fund Investment Plan Direct Growth is a Equity mutual fund scheme from SBI Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-01 is ₹54.47.",
+    "chunk_id": "0022a130-1c33-4233-8b68-755a3bbd5d8a",
+    "text": "SBI Children's Fund Investment Plan Direct Growth is a Equity mutual fund scheme from SBI Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-02 is ₹54.21.",
     "metadata": {
       "fund_id": "INF200KA1R07",
       "amc_name": "SBI Mutual Fund",
       "benchmark_name": "CRISIL Hybrid 35+65 Aggressive Index",
       "riskometer": "Very High",
       "nav": {
-        "value": 54.4652,
-        "date": "2026-12-01"
+        "value": 54.2118,
+        "date": "2026-12-02"
       },
-      "last_scraped_at": "2026-12-02T23:01:21.834594Z",
+      "last_scraped_at": "2026-12-04T02:18:11.347476Z",
       "source_urls": [
         "https://groww.in/mutual-funds/sbi-children's-fund-investment-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "6cb1c100-9904-41a2-917d-ed6138576000",
-    "text": "1Y returns: 10.89%. 3Y annualised returns: 20.57%. 5Y annualised returns: 18.63%. Since inception returns: 117.29%. Compared with category 1Y average 2.19%. category 3Y average 15.99%. category 5Y average 15.61%.",
+    "chunk_id": "32bf8fd1-cb87-44b7-a7f4-3e67cf9d5d81",
+    "text": "1Y returns: 11.40%. 3Y annualised returns: 20.37%. 5Y annualised returns: 18.42%. Since inception returns: 117.29%. Compared with category 1Y average 2.19%. category 3Y average 15.99%. category 5Y average 15.61%.",
     "metadata": {
       "returns": {
-        "one_year": 10.89,
-        "three_year": 20.57,
-        "five_year": 18.63,
+        "one_year": 11.4,
+        "three_year": 20.37,
+        "five_year": 18.42,
         "since_inception": 117.29,
         "benchmark_one_year": null,
         "benchmark_three_year": null,
@@ -2787,14 +2787,14 @@
         "category_avg_three_year": 15.986357003393906,
         "category_avg_five_year": 15.612299390110422
       },
-      "last_scraped_at": "2026-12-02T23:01:21.834594Z",
+      "last_scraped_at": "2026-12-04T02:18:11.347476Z",
       "source_urls": [
         "https://groww.in/mutual-funds/sbi-children's-fund-investment-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "85a2e63e-14c1-409e-9ea8-8509a41c6fe6",
+    "chunk_id": "b5dd4aa7-991c-408e-98c2-19abb9e844d0",
     "text": "Risk level: Very High. Standard deviation: 16.30. Sharpe ratio: 0.89. Alpha: 9.18. Beta: 0.81.",
     "metadata": {
       "risk": {
@@ -2804,14 +2804,14 @@
         "beta": 0.81,
         "alpha": 9.18
       },
-      "last_scraped_at": "2026-12-02T23:01:21.834594Z",
+      "last_scraped_at": "2026-12-04T02:18:11.347476Z",
       "source_urls": [
         "https://groww.in/mutual-funds/sbi-children's-fund-investment-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "184bb589-0da4-4c0a-8d15-a5bb2907e64e",
+    "chunk_id": "e1bc9700-0f54-4904-9e2c-d0bda932d3a8",
     "text": "Expense ratio is 1.01%. Exit load policy: With respect to units not subject to lock-in period and the holding period is less than\r\n3 years: Exit load of 3% if redeemed within 1 year, 2% if redeemed after 1 year but within 2 year, 1% if redeemed after 2 year but within 3 year. Minimum SIP investment is ₹500. Minimum lump-sum investment is ₹5000. Taxation: If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
     "metadata": {
       "operations": {
@@ -2825,14 +2825,14 @@
         "launch_date": null,
         "taxation": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
       },
-      "last_scraped_at": "2026-12-02T23:01:21.834594Z",
+      "last_scraped_at": "2026-12-04T02:18:11.347476Z",
       "source_urls": [
         "https://groww.in/mutual-funds/sbi-children's-fund-investment-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "f9fc35ab-88a4-4fa5-9be2-2a63d86b7eb2",
+    "chunk_id": "470aa74a-d28e-423a-be9e-37696e32bd6d",
     "text": "Top holdings include: Repo (13.48%), ASM Technologies Ltd (5.18%), Alphabet Inc Forgn. Eq (GOOGL) (4.41%), State Bank of India (4.40%), Kotak Mahindra Bank Ltd (4.11%), Thangamayil Jewellery Ltd (3.97%), EPAM Systems Inc (EPAM) (3.91%), Renew Energy Global PLC Forgn. Eq (RNW) (3.78%), Sona BLW Precision Forgings Ltd (3.74%), Hatsun Agro Products Ltd (3.51%).",
     "metadata": {
       "top_holdings": [
@@ -2898,14 +2898,14 @@
         }
       ],
       "turnover_ratio": 162,
-      "last_scraped_at": "2026-12-02T23:01:21.834594Z",
+      "last_scraped_at": "2026-12-04T02:18:11.347476Z",
       "source_urls": [
         "https://groww.in/mutual-funds/sbi-children's-fund-investment-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "a75905a2-c8ce-45df-8366-d80fd62a8c0f",
+    "chunk_id": "198d94fc-4e8f-40ac-9ea5-40099949dcfd",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -2913,38 +2913,38 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:01:21.834594Z",
+      "last_scraped_at": "2026-12-04T02:18:11.347476Z",
       "source_urls": [
         "https://groww.in/mutual-funds/sbi-children's-fund-investment-plan-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "11087d96-b4f2-4d3a-8ef9-f2ed065c834c",
-    "text": "SBI PSU Direct Plan Growth is a Equity mutual fund scheme from SBI Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-02 is ₹38.97.",
+    "chunk_id": "4a77428a-a4d6-4b58-ba8e-0b173c7d5757",
+    "text": "SBI PSU Direct Plan Growth is a Equity mutual fund scheme from SBI Mutual Fund with a risk level rated as Very High. Latest NAV as of 2026-12-03 is ₹38.75.",
     "metadata": {
       "fund_id": "INF200K01UY4",
       "amc_name": "SBI Mutual Fund",
       "benchmark_name": "BSE PSU Total Return Index",
       "riskometer": "Very High",
       "nav": {
-        "value": 38.9691,
-        "date": "2026-12-02"
+        "value": 38.7511,
+        "date": "2026-12-03"
       },
-      "last_scraped_at": "2026-12-02T23:01:39.953747Z",
+      "last_scraped_at": "2026-12-04T02:18:30.972243Z",
       "source_urls": [
         "https://groww.in/mutual-funds/sbi-psu-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "876a7c46-587b-4a01-a2ac-975bae74fd28",
-    "text": "1Y returns: 5.03%. 3Y annualised returns: 18.85%. 5Y annualised returns: 23.93%. Since inception returns: 3.93%. Compared with category 1Y average 5.81%. category 3Y average 28.28%. category 5Y average 29.79%.",
+    "chunk_id": "868f4dbc-b4f0-475d-8dda-90d7b6d4e0a6",
+    "text": "1Y returns: 6.00%. 3Y annualised returns: 18.61%. 5Y annualised returns: 23.89%. Since inception returns: 3.93%. Compared with category 1Y average 5.81%. category 3Y average 28.28%. category 5Y average 29.79%.",
     "metadata": {
       "returns": {
-        "one_year": 5.03,
-        "three_year": 18.85,
-        "five_year": 23.93,
+        "one_year": 6,
+        "three_year": 18.61,
+        "five_year": 23.89,
         "since_inception": 3.93,
         "benchmark_one_year": null,
         "benchmark_three_year": null,
@@ -2953,14 +2953,14 @@
         "category_avg_three_year": 28.28070290393152,
         "category_avg_five_year": 29.78700324101245
       },
-      "last_scraped_at": "2026-12-02T23:01:39.953747Z",
+      "last_scraped_at": "2026-12-04T02:18:30.972243Z",
       "source_urls": [
         "https://groww.in/mutual-funds/sbi-psu-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "45bfa85e-44ce-424a-8c90-f89d53d12058",
+    "chunk_id": "cbd652fa-af65-409e-807a-6bd0103c1e13",
     "text": "Risk level: Very High. Standard deviation: 22.33. Sharpe ratio: 0.68. Alpha: 1.64. Beta: 0.93.",
     "metadata": {
       "risk": {
@@ -2970,14 +2970,14 @@
         "beta": 0.93,
         "alpha": 1.64
       },
-      "last_scraped_at": "2026-12-02T23:01:39.953747Z",
+      "last_scraped_at": "2026-12-04T02:18:30.972243Z",
       "source_urls": [
         "https://groww.in/mutual-funds/sbi-psu-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "c97be53a-cd8d-461a-a994-e99f01352fa0",
+    "chunk_id": "c0b9a62b-5055-44bf-9216-d4d979cea9f2",
     "text": "Expense ratio is 0.98%. Exit load policy: Exit load of 0.50% if redeemed within 30 days. Minimum SIP investment is ₹500. Minimum lump-sum investment is ₹5000. Taxation: If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
     "metadata": {
       "operations": {
@@ -2991,14 +2991,14 @@
         "launch_date": null,
         "taxation": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
       },
-      "last_scraped_at": "2026-12-02T23:01:39.953747Z",
+      "last_scraped_at": "2026-12-04T02:18:30.972243Z",
       "source_urls": [
         "https://groww.in/mutual-funds/sbi-psu-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "134c6b3f-be60-463b-8456-f6e939cd57c5",
+    "chunk_id": "9daa72ad-919a-4600-ad55-1c398767021f",
     "text": "Top holdings include: State Bank of India (16.11%), NTPC Ltd (8.65%), Power Grid Corporation of India Ltd (7.74%), Bharat Electronics Ltd (7.70%), Hindustan Aeronautics Ltd (6.51%), GAIL (India) Ltd (6.44%), Bank Of Baroda (5.53%), Bharat Petroleum Corporation Ltd (4.46%), Bharat Heavy Electricals Ltd (4.07%), Indian Bank (3.95%).",
     "metadata": {
       "top_holdings": [
@@ -3064,14 +3064,14 @@
         }
       ],
       "turnover_ratio": 47,
-      "last_scraped_at": "2026-12-02T23:01:39.953747Z",
+      "last_scraped_at": "2026-12-04T02:18:30.972243Z",
       "source_urls": [
         "https://groww.in/mutual-funds/sbi-psu-fund-direct-growth"
       ]
     }
   },
   {
-    "chunk_id": "f01b1f63-6e73-4d1b-95a0-8db75a4e7f12",
+    "chunk_id": "20bad64b-d3d9-43f5-8378-5d005c4e238d",
     "text": "Latest mutual fund & market news Generic news stream from Groww; not specific to this single fund.",
     "metadata": {
       "headline": "Latest mutual fund & market news",
@@ -3079,7 +3079,7 @@
       "summary": "Generic news stream from Groww; not specific to this single fund.",
       "publisher": "Groww News",
       "url": "https://groww.in/blog/category/news",
-      "last_scraped_at": "2026-12-02T23:01:39.953747Z",
+      "last_scraped_at": "2026-12-04T02:18:30.972243Z",
       "source_urls": [
         "https://groww.in/mutual-funds/sbi-psu-fund-direct-growth"
       ]
