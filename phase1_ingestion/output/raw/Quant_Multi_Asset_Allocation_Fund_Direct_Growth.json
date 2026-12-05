@@ -15,17 +15,17 @@
     ]
   },
   "nav": {
-    "value": 173.6521,
-    "date": "02-Dec-2026",
+    "value": 173.7226,
+    "date": "04-Dec-2026",
     "high_52w": null,
     "high_52w_date": null,
     "low_52w": null,
     "low_52w_date": null
   },
   "returns": {
-    "one_year": 5.04,
-    "three_year": 17.62,
-    "five_year": 17.28,
+    "one_year": 5.1,
+    "three_year": 17.26,
+    "five_year": 17.4,
     "since_inception": 9.86,
     "benchmark_one_year": null,
     "benchmark_three_year": null,
@@ -157,7 +157,8 @@
       "Quant Consumption Fund Direct Growth",
       "Quant PSU Fund Direct Growth",
       "Quant Equity Savings Fund Direct Growth",
-      "Quant Income Plus Arbitrage Active FoF Direct Growth"
+      "Quant Income Plus Arbitrage Active FoF Direct Growth",
+      "Quant Diversified Equity All Cap Active FOF Direct Growth"
     ]
   },
   "news_context": [
@@ -172,5 +173,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/quant-multi-asset-allocation-fund-direct-growth"
   ],
-  "last_scraped_at": "2026-12-04T02:18:14.672090Z"
+  "last_scraped_at": "2026-12-05T09:29:50.947157Z"
 }
