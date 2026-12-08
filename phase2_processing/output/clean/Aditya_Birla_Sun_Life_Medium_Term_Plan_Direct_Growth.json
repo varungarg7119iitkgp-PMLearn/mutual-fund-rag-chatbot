@@ -14,17 +14,17 @@
     ]
   },
   "nav": {
-    "value": 48.3149,
-    "date": "2026-12-04",
+    "value": 48.3904,
+    "date": "2026-12-07",
     "high_52w": null,
     "high_52w_date": null,
     "low_52w": null,
     "low_52w_date": null
   },
   "returns": {
-    "one_year": 7.52,
-    "three_year": 10.39,
-    "five_year": 12.57,
+    "one_year": 7.54,
+    "three_year": 10.41,
+    "five_year": 12.61,
     "since_inception": 4.91,
     "benchmark_one_year": null,
     "benchmark_three_year": null,
@@ -45,61 +45,61 @@
       {
         "name": "GOVERNMENT OF INDIA 37426 GOI 11MY36 6.94 FV RS 100",
         "percentage": null,
-        "weight_pct": 17.80808239,
+        "weight_pct": 12.17544189,
         "sector": null
       },
       {
         "name": "Repo",
         "percentage": null,
-        "weight_pct": 6.24618497,
-        "sector": null
-      },
-      {
-        "name": "Net Receivables",
-        "percentage": null,
-        "weight_pct": 3.73482401,
+        "weight_pct": 5.79277505,
         "sector": null
       },
       {
         "name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 26C 7.27 BD 23FB29 FVRS1LAC",
         "percentage": null,
-        "weight_pct": 3.65683005,
+        "weight_pct": 3.62446096,
+        "sector": null
+      },
+      {
+        "name": "\"JSW PAINTS LIMITED 5.50 NCD 09NV29 FVRS1LAC\"",
+        "percentage": null,
+        "weight_pct": 3.34164474,
         "sector": null
       },
       {
         "name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 26A 6.66 BD 12OT28 FVRS1LAC",
         "percentage": null,
-        "weight_pct": 3.34050712,
+        "weight_pct": 3.31492413,
         "sector": null
       },
       {
         "name": "HINDUJA LEYLAND FINANCE LIMITED 9.25 NCD 09JL31 FVRS1LAC",
         "percentage": null,
-        "weight_pct": 3.24428754,
+        "weight_pct": 3.20911034,
         "sector": null
       },
       {
         "name": "CHOLAMANDALAM INVESTMENT AND FINANCE COMPANY LIMITED SR SD79 8.66 NCD 23FB33 FVRS1LAC",
         "percentage": null,
-        "weight_pct": 3.02483877,
+        "weight_pct": 3.01290318,
         "sector": null
       },
       {
         "name": "HDFC Bank Ltd (15-Jan-2027)",
         "percentage": null,
-        "weight_pct": 2.94561873,
+        "weight_pct": 2.94259724,
         "sector": null
       },
       {
         "name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 26F 7.44 BD 17JL29 FVRS1LAC",
         "percentage": null,
-        "weight_pct": 2.92743553,
+        "weight_pct": 2.91162541,
         "sector": null
       },
       {
         "name": "OXYZO FINANCIAL SERVICES LIMITED 9.9 NCD 13MR29 FVRS1LAC",
         "percentage": null,
-        "weight_pct": 2.65779883,
+        "weight_pct": 2.63704811,
         "sector": null
       }
     ],
@@ -162,5 +162,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/aditya-birla-sun-life-medium-term-plan-direct-growth"
   ],
-  "last_scraped_at": "2026-12-07T10:12:24.733324Z"
+  "last_scraped_at": "2026-12-08T12:04:30.693604Z"
 }

@@ -14,17 +14,17 @@
     ]
   },
   "nav": {
-    "value": 28.3852,
-    "date": "04-Dec-2026",
+    "value": 28.4246,
+    "date": "07-Dec-2026",
     "high_52w": null,
     "high_52w_date": null,
     "low_52w": null,
     "low_52w_date": null
   },
   "returns": {
-    "one_year": 10.91,
-    "three_year": 12.9,
-    "five_year": 10.81,
+    "one_year": 10.92,
+    "three_year": 12.92,
+    "five_year": 10.84,
     "since_inception": 8.39,
     "benchmark_one_year": null,
     "benchmark_three_year": null,
@@ -45,61 +45,61 @@
       {
         "name": "Repo",
         "percentage": null,
-        "weight_pct": 13.50204135,
+        "weight_pct": 12.08074914,
         "sector": null
       },
       {
         "name": "GOVERNMENT OF INDIA 37426 GOI 11MY36 6.94 FV RS 100",
         "percentage": null,
-        "weight_pct": 9.00084411,
+        "weight_pct": 9.15942568,
+        "sector": null
+      },
+      {
+        "name": "\"JSW PAINTS LIMITED 5.50 NCD 09NV29 FVRS1LAC\"",
+        "percentage": null,
+        "weight_pct": 5.23421472,
         "sector": null
       },
       {
         "name": "SK FINANCE LIMITED 9.1 NCD 10AG29 FVRS1LAC",
         "percentage": null,
-        "weight_pct": 5.31874968,
+        "weight_pct": 5.19156239,
         "sector": null
       },
       {
         "name": "ERIS LIFESCIENCES LIMITED STRPP II 8.73 NCD 07JU27 FVRS1LAC",
         "percentage": null,
-        "weight_pct": 4.57209585,
+        "weight_pct": 4.47198795,
         "sector": null
       },
       {
         "name": "JUBILANT BEVCO LIMITED NCD 31MY28 FVRS1LAC",
         "percentage": null,
-        "weight_pct": 4.2548502,
+        "weight_pct": 4.18378168,
         "sector": null
       },
       {
         "name": "JTPM METAL TRADERS LIMITED NCD 30AP30 FVRS1LAC",
         "percentage": null,
-        "weight_pct": 3.67919994,
+        "weight_pct": 3.62358697,
         "sector": null
       },
       {
         "name": "ADANI AIRPORT HOLDINGS LIMITED 8.45 NCD 12FB29 FVRS1LAC",
         "percentage": null,
-        "weight_pct": 3.44147886,
+        "weight_pct": 3.36205701,
         "sector": null
       },
       {
         "name": "GMR AIRPORTS LIMITED 5 BD 13FB27 FVRS1LAC",
         "percentage": null,
-        "weight_pct": 3.21254813,
-        "sector": null
-      },
-      {
-        "name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR I 6.66 BD 25OT28 FVRS1LAC",
-        "percentage": null,
-        "weight_pct": 2.82060819,
+        "weight_pct": 3.16262275,
         "sector": null
       },
       {
         "name": "Net Receivables",
         "percentage": null,
-        "weight_pct": 2.65830695,
+        "weight_pct": 1.99058683,
         "sector": null
       }
     ],
@@ -162,5 +162,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/birla-sun-life-corporate-bond-fund-direct-growth"
   ],
-  "last_scraped_at": "2026-12-07T10:12:18.602883Z"
+  "last_scraped_at": "2026-12-08T12:04:24.513466Z"
 }
