@@ -14,17 +14,17 @@
     ]
   },
   "nav": {
-    "value": 48.3904,
-    "date": "2026-12-07",
+    "value": 48.4078,
+    "date": "2026-12-08",
     "high_52w": null,
     "high_52w_date": null,
     "low_52w": null,
     "low_52w_date": null
   },
   "returns": {
-    "one_year": 7.54,
-    "three_year": 10.41,
-    "five_year": 12.61,
+    "one_year": 7.7,
+    "three_year": 10.44,
+    "five_year": 12.6,
     "since_inception": 4.91,
     "benchmark_one_year": null,
     "benchmark_three_year": null,
@@ -162,5 +162,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/aditya-birla-sun-life-medium-term-plan-direct-growth"
   ],
-  "last_scraped_at": "2026-12-08T12:04:30.693604Z"
+  "last_scraped_at": "2026-12-09T13:12:04.991519Z"
 }

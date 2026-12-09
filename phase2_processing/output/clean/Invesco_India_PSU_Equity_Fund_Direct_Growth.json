@@ -15,17 +15,17 @@
     ]
   },
   "nav": {
-    "value": 77.69,
-    "date": "2026-12-07",
+    "value": 77.67,
+    "date": "2026-12-08",
     "high_52w": null,
     "high_52w_date": null,
     "low_52w": null,
     "low_52w_date": null
   },
   "returns": {
-    "one_year": 0.76,
-    "three_year": 14.13,
-    "five_year": 21.3,
+    "one_year": 2.44,
+    "three_year": 14.12,
+    "five_year": 21.07,
     "since_inception": 11.34,
     "benchmark_one_year": null,
     "benchmark_three_year": null,
@@ -153,5 +153,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/invesco-india-psu-equity-fund-direct-growth"
   ],
-  "last_scraped_at": "2026-12-08T12:04:54.455161Z"
+  "last_scraped_at": "2026-12-09T13:12:29.305469Z"
 }
