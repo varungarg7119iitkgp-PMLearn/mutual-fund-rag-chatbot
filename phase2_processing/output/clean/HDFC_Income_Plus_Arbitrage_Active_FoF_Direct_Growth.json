@@ -15,17 +15,17 @@
     ]
   },
   "nav": {
-    "value": 46.1589,
-    "date": "2026-12-08",
+    "value": 46.1672,
+    "date": "2026-12-09",
     "high_52w": null,
     "high_52w_date": null,
     "low_52w": null,
     "low_52w_date": null
   },
   "returns": {
-    "one_year": 4.9,
+    "one_year": 5.03,
     "three_year": 7.33,
-    "five_year": 10.22,
+    "five_year": 10.18,
     "since_inception": 10.91,
     "benchmark_one_year": null,
     "benchmark_three_year": null,
@@ -46,31 +46,31 @@
       {
         "name": "HDFC Medium Term Opportunities Direct Plan-Growth",
         "percentage": null,
-        "weight_pct": 44.51,
+        "weight_pct": 44.69,
         "sector": null
       },
       {
         "name": "HDFC Arbitrage Fund Direct-Growth",
         "percentage": null,
-        "weight_pct": 37.33,
+        "weight_pct": 37.43,
         "sector": null
       },
       {
         "name": "HDFC Money Market Fund Direct-Growth",
         "percentage": null,
-        "weight_pct": 17.39,
+        "weight_pct": 17.4,
         "sector": null
       },
       {
         "name": "Repo",
         "percentage": null,
-        "weight_pct": 0.84,
+        "weight_pct": 0.54,
         "sector": null
       },
       {
         "name": "Net Payables",
         "percentage": null,
-        "weight_pct": -0.07,
+        "weight_pct": -0.06,
         "sector": null
       }
     ],
@@ -131,5 +131,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/hdfc-i-come-plus-arbitrage-active-fof-direct-growth"
   ],
-  "last_scraped_at": "2026-12-09T13:11:49.798222Z"
+  "last_scraped_at": "2026-12-10T15:41:27.151310Z"
 }

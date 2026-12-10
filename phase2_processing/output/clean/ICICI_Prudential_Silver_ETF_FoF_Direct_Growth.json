@@ -15,16 +15,16 @@
     ]
   },
   "nav": {
-    "value": 23.931,
-    "date": "2026-12-08",
+    "value": 23.6995,
+    "date": "2026-12-09",
     "high_52w": null,
     "high_52w_date": null,
     "low_52w": null,
     "low_52w_date": null
   },
   "returns": {
-    "one_year": -12.84,
-    "three_year": 26.82,
+    "one_year": -13.97,
+    "three_year": 26.38,
     "five_year": null,
     "since_inception": null,
     "benchmark_one_year": null,
@@ -46,19 +46,19 @@
       {
         "name": "ICICI Prudential Silver ETF - Growth",
         "percentage": null,
-        "weight_pct": 99.87443838,
+        "weight_pct": 99.96651582,
         "sector": null
       },
       {
         "name": "Repo",
         "percentage": null,
-        "weight_pct": 0.3785587,
+        "weight_pct": 0.44296396,
         "sector": null
       },
       {
         "name": "Net Payables",
         "percentage": null,
-        "weight_pct": -0.25299708,
+        "weight_pct": -0.40947979,
         "sector": null
       }
     ],
@@ -130,5 +130,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/icici-prudential-silver-etf-fof-direct-growth"
   ],
-  "last_scraped_at": "2026-12-09T13:11:38.160552Z"
+  "last_scraped_at": "2026-12-10T15:41:15.386177Z"
 }
