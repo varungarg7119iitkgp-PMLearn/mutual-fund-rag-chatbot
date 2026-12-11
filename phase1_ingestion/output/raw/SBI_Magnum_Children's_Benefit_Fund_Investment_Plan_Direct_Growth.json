@@ -15,17 +15,17 @@
     ]
   },
   "nav": {
-    "value": 54.4682,
-    "date": "09-Dec-2026",
+    "value": 53.974,
+    "date": "10-Dec-2026",
     "high_52w": null,
     "high_52w_date": null,
     "low_52w": null,
     "low_52w_date": null
   },
   "returns": {
-    "one_year": 13.18,
-    "three_year": 20.01,
-    "five_year": 18.47,
+    "one_year": 12.53,
+    "three_year": 19.63,
+    "five_year": 18.31,
     "since_inception": 117.29,
     "benchmark_one_year": null,
     "benchmark_three_year": null,
@@ -46,61 +46,61 @@
       {
         "name": "Repo",
         "percentage": null,
-        "weight_pct": 13.4849391,
-        "sector": null
-      },
-      {
-        "name": "ASM Technologies Ltd",
-        "percentage": null,
-        "weight_pct": 5.18213689,
+        "weight_pct": 11.917623,
         "sector": null
       },
       {
         "name": "Alphabet Inc Forgn. Eq (GOOGL)",
         "percentage": null,
-        "weight_pct": 4.40633227,
+        "weight_pct": 5.432188,
         "sector": null
       },
       {
         "name": "State Bank of India",
         "percentage": null,
-        "weight_pct": 4.4032422,
+        "weight_pct": 4.902759,
+        "sector": null
+      },
+      {
+        "name": "ASM Technologies Ltd",
+        "percentage": null,
+        "weight_pct": 4.888199,
         "sector": null
       },
       {
         "name": "Kotak Mahindra Bank Ltd",
         "percentage": null,
-        "weight_pct": 4.10890939,
-        "sector": null
-      },
-      {
-        "name": "Thangamayil Jewellery Ltd",
-        "percentage": null,
-        "weight_pct": 3.96559604,
-        "sector": null
-      },
-      {
-        "name": "EPAM Systems Inc (EPAM)",
-        "percentage": null,
-        "weight_pct": 3.91434531,
-        "sector": null
-      },
-      {
-        "name": "Renew Energy Global PLC Forgn. Eq (RNW)",
-        "percentage": null,
-        "weight_pct": 3.78328417,
+        "weight_pct": 4.187788,
         "sector": null
       },
       {
         "name": "Sona BLW Precision Forgings Ltd",
         "percentage": null,
-        "weight_pct": 3.73689236,
+        "weight_pct": 3.546343,
         "sector": null
       },
       {
         "name": "Hatsun Agro Products Ltd",
         "percentage": null,
-        "weight_pct": 3.50658005,
+        "weight_pct": 3.515184,
+        "sector": null
+      },
+      {
+        "name": "Renew Energy Global PLC Forgn. Eq (RNW)",
+        "percentage": null,
+        "weight_pct": 3.416086,
+        "sector": null
+      },
+      {
+        "name": "Thangamayil Jewellery Ltd",
+        "percentage": null,
+        "weight_pct": 3.099479,
+        "sector": null
+      },
+      {
+        "name": "Adani Enterprises Ltd",
+        "percentage": null,
+        "weight_pct": 3.086416,
         "sector": null
       }
     ],
@@ -150,5 +150,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/sbi-children's-fund-investment-plan-direct-growth"
   ],
-  "last_scraped_at": "2026-12-10T15:41:40.175502Z"
+  "last_scraped_at": "2026-12-11T16:50:33.641715Z"
 }
