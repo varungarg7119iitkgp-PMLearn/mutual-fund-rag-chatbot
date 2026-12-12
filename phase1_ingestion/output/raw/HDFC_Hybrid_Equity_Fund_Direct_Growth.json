@@ -14,17 +14,17 @@
     ]
   },
   "nav": {
-    "value": 130.748,
-    "date": "10-Dec-2026",
+    "value": 131.557,
+    "date": "11-Dec-2026",
     "high_52w": null,
     "high_52w_date": null,
     "low_52w": null,
     "low_52w_date": null
   },
   "returns": {
-    "one_year": 0.32,
-    "three_year": 7.28,
-    "five_year": 9.23,
+    "one_year": 0.64,
+    "three_year": 7.52,
+    "five_year": 9.36,
     "since_inception": 11.8,
     "benchmark_one_year": null,
     "benchmark_three_year": null,
@@ -45,61 +45,61 @@
       {
         "name": "HDFC Bank Ltd",
         "percentage": null,
-        "weight_pct": 8.06841424,
+        "weight_pct": 9.32220871,
         "sector": null
       },
       {
         "name": "ICICI Bank Ltd",
         "percentage": null,
-        "weight_pct": 6.38681999,
-        "sector": null
-      },
-      {
-        "name": "Reliance Industries Ltd",
-        "percentage": null,
-        "weight_pct": 4.11790629,
-        "sector": null
-      },
-      {
-        "name": "Axis Bank Ltd",
-        "percentage": null,
-        "weight_pct": 3.19749123,
-        "sector": null
-      },
-      {
-        "name": "Kotak Mahindra Bank Ltd",
-        "percentage": null,
-        "weight_pct": 3.03284969,
-        "sector": null
-      },
-      {
-        "name": "State Bank of India",
-        "percentage": null,
-        "weight_pct": 2.89470288,
-        "sector": null
-      },
-      {
-        "name": "Maruti Suzuki India Ltd",
-        "percentage": null,
-        "weight_pct": 2.37038597,
-        "sector": null
-      },
-      {
-        "name": "Infosys Ltd",
-        "percentage": null,
-        "weight_pct": 2.26430245,
-        "sector": null
-      },
-      {
-        "name": "Larsen & Toubro Ltd",
-        "percentage": null,
-        "weight_pct": 2.23189999,
+        "weight_pct": 6.32600129,
         "sector": null
       },
       {
         "name": "Repo",
         "percentage": null,
-        "weight_pct": 2.03160524,
+        "weight_pct": 4.21968628,
+        "sector": null
+      },
+      {
+        "name": "Reliance Industries Ltd",
+        "percentage": null,
+        "weight_pct": 3.39486223,
+        "sector": null
+      },
+      {
+        "name": "Axis Bank Ltd",
+        "percentage": null,
+        "weight_pct": 2.90872548,
+        "sector": null
+      },
+      {
+        "name": "State Bank of India",
+        "percentage": null,
+        "weight_pct": 2.81018983,
+        "sector": null
+      },
+      {
+        "name": "Maruti Suzuki India Ltd",
+        "percentage": null,
+        "weight_pct": 2.64299337,
+        "sector": null
+      },
+      {
+        "name": "Kotak Mahindra Bank Ltd",
+        "percentage": null,
+        "weight_pct": 2.62971046,
+        "sector": null
+      },
+      {
+        "name": "Infosys Ltd",
+        "percentage": null,
+        "weight_pct": 2.07201324,
+        "sector": null
+      },
+      {
+        "name": "Larsen & Toubro Ltd",
+        "percentage": null,
+        "weight_pct": 2.0157567,
         "sector": null
       }
     ],
@@ -165,5 +165,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/hdfc-premier-multi-cap-fund-direct-growth"
   ],
-  "last_scraped_at": "2026-12-11T16:50:46.743471Z"
+  "last_scraped_at": "2026-12-12T15:51:11.458720Z"
 }
