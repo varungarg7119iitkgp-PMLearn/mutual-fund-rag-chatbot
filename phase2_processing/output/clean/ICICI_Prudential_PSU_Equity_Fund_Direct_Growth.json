@@ -119,7 +119,7 @@
     "exit_load": "Exit Load 1% if redeem before 1 month from the date of allotment.",
     "min_investment": {
       "sip": 100,
-      "lumpsum": 5000
+      "lumpsum": 100
     },
     "fund_size_cr": null,
     "launch_date": null,
@@ -148,5 +148,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/icici-prudential-psu-equity-fund-direct-growth"
   ],
-  "last_scraped_at": "2026-12-13T14:45:43.352173Z"
+  "last_scraped_at": "2026-12-14T16:01:49.181408Z"
 }
