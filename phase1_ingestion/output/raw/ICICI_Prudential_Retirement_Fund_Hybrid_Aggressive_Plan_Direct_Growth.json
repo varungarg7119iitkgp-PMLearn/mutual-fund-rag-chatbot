@@ -14,17 +14,17 @@
     ]
   },
   "nav": {
-    "value": 31.08,
-    "date": "15-Dec-2026",
+    "value": 31.04,
+    "date": "16-Dec-2026",
     "high_52w": null,
     "high_52w_date": null,
     "low_52w": null,
     "low_52w_date": null
   },
   "returns": {
-    "one_year": 3.98,
-    "three_year": 13.59,
-    "five_year": 14.68,
+    "one_year": 4.09,
+    "three_year": 13.53,
+    "five_year": 14.66,
     "since_inception": 13.83,
     "benchmark_one_year": null,
     "benchmark_three_year": null,
@@ -150,5 +150,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/icici-prudential-retirement-fund-hybrid-aggressive-plan-direct-growth"
   ],
-  "last_scraped_at": "2026-12-16T12:42:41.153289Z"
+  "last_scraped_at": "2026-12-17T07:33:41.958246Z"
 }
