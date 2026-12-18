@@ -15,8 +15,8 @@
     ]
   },
   "nav": {
-    "value": 171.1323,
-    "date": "16-Dec-2026",
+    "value": 172.0022,
+    "date": "17-Dec-2026",
     "high_52w": null,
     "high_52w_date": null,
     "low_52w": null,
@@ -38,7 +38,7 @@
     "riskometer": "High",
     "standard_deviation": 11.69,
     "sharpe_ratio": 1.03,
-    "beta": 0.76,
+    "beta": 6.36,
     "alpha": null
   },
   "portfolio": {
@@ -173,5 +173,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/quant-multi-asset-allocation-fund-direct-growth"
   ],
-  "last_scraped_at": "2026-12-17T07:33:38.665373Z"
+  "last_scraped_at": "2026-12-18T06:57:04.457497Z"
 }

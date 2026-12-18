@@ -15,8 +15,8 @@
     ]
   },
   "nav": {
-    "value": 38.1888,
-    "date": "2026-12-16",
+    "value": 38.3009,
+    "date": "2026-12-17",
     "high_52w": null,
     "high_52w_date": null,
     "low_52w": null,
@@ -24,8 +24,8 @@
   },
   "returns": {
     "one_year": 5.49,
-    "three_year": 14.34,
-    "five_year": 23.24,
+    "three_year": 14.44,
+    "five_year": 23.87,
     "since_inception": 3.93,
     "benchmark_one_year": null,
     "benchmark_three_year": null,
@@ -153,5 +153,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/sbi-psu-fund-direct-growth"
   ],
-  "last_scraped_at": "2026-12-17T07:33:55.771336Z"
+  "last_scraped_at": "2026-12-18T06:57:20.699555Z"
 }
