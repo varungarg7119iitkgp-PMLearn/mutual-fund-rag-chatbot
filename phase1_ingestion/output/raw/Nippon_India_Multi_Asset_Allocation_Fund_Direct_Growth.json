@@ -14,17 +14,17 @@
     ]
   },
   "nav": {
-    "value": 26.8084,
-    "date": "17-Dec-2026",
+    "value": 26.8256,
+    "date": "18-Dec-2026",
     "high_52w": null,
     "high_52w_date": null,
     "low_52w": null,
     "low_52w_date": null
   },
   "returns": {
-    "one_year": 5.57,
-    "three_year": 15.15,
-    "five_year": 14.75,
+    "one_year": 5.87,
+    "three_year": 15.22,
+    "five_year": 15.02,
     "since_inception": 31.9,
     "benchmark_one_year": null,
     "benchmark_three_year": null,
@@ -37,7 +37,7 @@
     "riskometer": "Very High",
     "standard_deviation": 9.91,
     "sharpe_ratio": 1.09,
-    "beta": null,
+    "beta": 0.98,
     "alpha": null
   },
   "portfolio": {
@@ -149,5 +149,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/nippon-india-multi-asset-allocation-fund-direct-growth"
   ],
-  "last_scraped_at": "2026-12-18T06:57:11.114599Z"
+  "last_scraped_at": "2026-12-19T06:42:27.726314Z"
 }
