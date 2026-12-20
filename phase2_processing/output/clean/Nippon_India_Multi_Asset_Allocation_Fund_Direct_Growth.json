@@ -22,9 +22,9 @@
     "low_52w_date": null
   },
   "returns": {
-    "one_year": 5.87,
-    "three_year": 15.22,
-    "five_year": 15.02,
+    "one_year": 5.93,
+    "three_year": 15.3,
+    "five_year": 15.03,
     "since_inception": 31.9,
     "benchmark_one_year": null,
     "benchmark_three_year": null,
@@ -149,5 +149,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/nippon-india-multi-asset-allocation-fund-direct-growth"
   ],
-  "last_scraped_at": "2026-12-19T06:42:27.726314Z"
+  "last_scraped_at": "2026-12-20T06:50:58.072355Z"
 }
