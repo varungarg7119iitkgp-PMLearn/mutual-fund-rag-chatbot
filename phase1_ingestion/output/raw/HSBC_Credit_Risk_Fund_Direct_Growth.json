@@ -14,17 +14,17 @@
     ]
   },
   "nav": {
-    "value": 38.1963,
-    "date": "23-Dec-2026",
+    "value": 38.2246,
+    "date": "24-Dec-2026",
     "high_52w": null,
     "high_52w_date": null,
     "low_52w": null,
     "low_52w_date": null
   },
   "returns": {
-    "one_year": 6,
-    "three_year": 11.5,
-    "five_year": 9.11,
+    "one_year": 5.93,
+    "three_year": 11.51,
+    "five_year": 9.13,
     "since_inception": null,
     "benchmark_one_year": null,
     "benchmark_three_year": null,
@@ -155,5 +155,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/hsbc-credit-risk-fund-direct-growth"
   ],
-  "last_scraped_at": "2026-12-24T07:40:34.429465Z"
+  "last_scraped_at": "2026-12-25T07:53:13.497966Z"
 }
