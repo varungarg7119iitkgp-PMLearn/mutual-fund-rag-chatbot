@@ -23,9 +23,9 @@
     "low_52w_date": null
   },
   "returns": {
-    "one_year": 12.52,
-    "three_year": 18.93,
-    "five_year": 18.59,
+    "one_year": 12.74,
+    "three_year": 18.83,
+    "five_year": 18.76,
     "since_inception": 117.29,
     "benchmark_one_year": null,
     "benchmark_three_year": null,
@@ -150,5 +150,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/sbi-children's-fund-investment-plan-direct-growth"
   ],
-  "last_scraped_at": "2026-12-25T07:53:19.629415Z"
+  "last_scraped_at": "2026-12-26T07:35:48.188937Z"
 }
