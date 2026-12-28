@@ -74,7 +74,7 @@
     "turnover_ratio": null
   },
   "operations": {
-    "expense_ratio": 0.14,
+    "expense_ratio": 0.25,
     "exit_load": "Exit load of 0.25%, if redeemed within 7 days.",
     "min_investment": {
       "sip": 100,
@@ -130,5 +130,5 @@
   "source_urls": [
     "https://groww.in/mutual-funds/axis-silver-fof-direct-growth"
   ],
-  "last_scraped_at": "2026-12-25T07:52:53.129511Z"
+  "last_scraped_at": "2026-12-28T08:33:03.296392Z"
 }
